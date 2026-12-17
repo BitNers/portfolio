@@ -1,510 +1,921 @@
 <!DOCTYPE html>
-<html lang="pt-br">
-
+<html lang="pt-BR" data-theme="dark" data-base="." data-default-lang="pt">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Developer BitNers Portfolio Github.">
-    <meta name="theme-color" content="#330033">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wesley Silva (BitNers) — Engenheiro Back-End | C# .NET, Python &amp; SQL</title>
+  <meta name="description" content="Portfólio de Wesley Silva (BitNers), Engenheiro Back-End com 7+ anos em TI e Engenharia de Software. Especialista em C# (.NET Core), Python, SQL Tuning, RabbitMQ e sistemas críticos.">
+  <meta name="author" content="Wesley Silva">
+  <meta name="theme-color" content="#0B0F17">
 
-    <link
-        href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,600,600i,700,700i|Raleway:300,300i,400,400i,500,500i,600,600i,700,700i|Poppins:300,300i,400,400i,500,500i,600,600i,700,700i"
-        rel="preload" as="style" defer>
-        
-        <link rel="stylesheet" href="assets/css/bootstrap.min.css">
-        <link rel="stylesheet" href="assets/css/home.css" defer>
-        <link rel="stylesheet" href="assets/css/hero.css" defer>
-    <link rel="stylesheet" href="https://cdn.lineicons.com/2.0/LineIcons.css" defer>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+  <link rel="canonical" href="https://bitners.github.io/portfolio/">
+  <link rel="alternate" hreflang="pt-BR" href="https://bitners.github.io/portfolio/">
+  <link rel="alternate" hreflang="en" href="https://bitners.github.io/portfolio/global/">
+  <link rel="alternate" hreflang="x-default" href="https://bitners.github.io/portfolio/">
 
-    <link rel="icon" href="assets/images/coding.png" async>
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Wesley Silva (BitNers) — Engenheiro Back-End | .NET, Python &amp; Dados">
+  <meta property="og:description" content="Arquitetura Back-End, integrações regulatórias, mensageria com RabbitMQ e performance de dados em SQL/NoSQL.">
+  <meta property="og:url" content="https://bitners.github.io/portfolio/">
+  <meta property="og:image" content="https://bitners.github.io/portfolio/assets/images/me.jpg">
 
-    <title>Wesley Silva - BitNers</title>
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+  <link rel="alternate icon" type="image/png" href="assets/images/coding.png">
 
-    
-</head>
-<style>
-    @font-face {
-        font-family: 'Blonde';
-        font-style: normal;
-        font-weight: 300;
-        src: url('./assets/fonts/Blonde.woff2');
-    }
-</style>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
 
-<body>
-
-    <div class="container-fluid">
-        <div class="row h-100" id="row-body">
-
-            <div class="col-12 col-md-2 sidebar text-center" id="personalinfo">
-
-                <div class="container animate__animated animate__fadeInUp" id="person-card-photo">
-                    <div class="row h-100">
-                        <div class="col h-100">
-                            <img class="img-fluid" src="assets/images/me.jpg" alt="Wesley Silva"
-                                id="profile-pic">
-                            <h2 id="title-profile-pic">Wesley Silva</h2>
-                            <a href="global/index.html" class="lni icon" 
-                                        rel="noopener"
-                                        style=" padding:0px; width: 100%; font-size: 22px !important; font-style: italic !important; font-weight: 100 !important;">🌐 English Version</a>
-                        </div>
-                    </div>
-                    <br>
-                    <div class="row align-items-end" id="IconsSocialMedia">
-                        <div class="col">
-
-                            <a href="https://www.linkedin.com/in/wesleysilva2/" class="lni lni-linkedin icon"
-                                target="_blank" rel="noopener"></a>
-                            <a href="https://github.com/BitNers" class="lni lni-github icon" target="_blank"
-                                rel="noopener"></a>
-                            <div class="row">
-                                <div class="col">
-                                    <br><a href="assets/docs/cv-wesley-2024.pdf" class="lni lni-paperclip icon"
-                                        target="_blank" rel="noopener"
-                                        style=" padding:0px; width: 100%; font-size: 22px !important;">Confira meu
-                                        CV</a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    
-                </div>
-            </div>
-
-
-            <div class="col-md-10 offset-md-2" id="content-right">
-
-                <div class="jumbotron jumbotron-fluid" id="hero-jumbotron" title="Foto por Mihai">
-                    <!-- Photo by Mihai (Unsplash)-->
-                    <div class="d-flex flex-column justify-content-center" id="container-hero-section">
-                        <h1 class="display-2 animate__animated  animate__fadeInUp">Wesley &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  Silva</h1>
-                        <p class="pt-3 lead animate__animated animate__fadeInRight animate__delay-1s">$
-                            <span class="typed"
-                                data-typed-items="Desenvolvedor Back-End, Administrador de Redes e Sistemas, Entusiasta em IoT"></span>
-                        </p>
-
-                    </div>
-
-                </div>
-                
-
-                <!-- 
-                
-                    SOBRE MIM
-
-                    -->
-
-                <br><br>
-                <div style="padding-top: 1rem;"></div>
-                <div class="container">
-                    <div class="row">
-                        <div class="col-12">
-                            <h1>Sobre mim</h1>                          
-                            <br>
-                        </div>
-                        <div class="row">
-                            <div class="col-12 col-md-6">
-                                
-                                <div class="row">
-                                    <div class="col-12">
-                                        <h2 class="lead text-justify" id="aboutme">Meu nome é <b class="purple-underline">Wesley Silva</b>, tenho 
-                                            <span id="myAge"></span>
-                                            anos e moro no Rio de Janeiro. 
-                                            Sou Bacharel em <b>Ciência da Computação</b> pela faculdade da Anhanguera - UNIAN.<br>
-                                            Tenho mais de 4 anos de experiência na área da Tecnologia da Informação disposto a trazer a melhor solução para qualquer desafio.
-                                    </div>
-                                </div>
-                               
-                            </div>
-                            <div class="col-12 col-md-6 ">
-                                <div class="row">
-                                    <div class="col-12">
-                                        <h2 class="lead text-right" id="aboutme">Desde sempre, tive o prazer e o desejo em seguir a área de tecnologia, 
-                                            com base para trabalhar em Back-End como minha principal área, continuamente aprendendo coisas novas, sendo cooperativo e 
-                                            produzindo resultados e alcançar metas. <i>Mente aberta e flexível para trabalhar com novas tecnologias e outras áreas se necessário.</i>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- 
-                
-                    HABILIDADES
-                    
-                    -->
-                    <br><br>
-                    <div class="row">
-                        <div class="col-12">
-                            <h1>Main Skills</h1>
-                            <h2 class="lead text-justify" id="aboutmyskills">Aqui descrevo minhas principais habilidades, com um domínio sólido e preparado.
-                            </h2>
-                        </div>
-
-                        <div class="row row-cols-1 row-cols-md-3 g-4 justify-content-center" id="row-skills">
-                            <div class="col">
-                                <div class="card">
-                                    <img src="assets/images/logos/Csharp-logo.png" class="img-fluid card-img-top"
-                                        alt="C#">
-                                    <div class="card-body">
-                                        <h5 class="card-title">C# e Framework .NET</h5>
-                                        <p class="card-text">Conhecimentos das principais classes do C# e o Framework
-                                            .NET como <b>Entity Framework</b> e <b>ASP.NET</b>.
-                                        </p>
-                                    </div>
-                                </div>
-                            </div>
-
-                            <div class="col">
-                                <div class="card">
-                                    <img src="assets/images/logos/Python-logo.png" class="img-fluid card-img-top"
-                                        alt="Python">
-                                    <div class="card-body">
-                                        <h5 class="card-title">Python</h5>
-                                        <p class="card-text">Conhecimento das principais funcionalidades de Python além
-                                            de diversar bibliotecas para <b>Machine Learning</b>, <b>Data Science</b>, <b>DevOps</b> e <b>Desenvolvimento Web (Flask)</b>. </p>
-                                    </div>
-                                </div>
-                            </div>
-
-                            <div class="col">
-                                <div class="card">
-                                    <img src="assets/images/logos/DB-logo.png" class="img-fluid card-img-top"
-                                        alt="SQL">
-                                    <div class="card-body">
-                                        <h5 class="card-title">Banco de Dados SQL</h5>
-                                        <p class="card-text">Conhecimento em bancos de dados SQL, contemplando: <i>modelagem, criação e manutenção</i>; além do conhecimento avançando como 
-                                            <i><b>Tuning, Execution Plan, Describe</b></i>, entre outros.
-                                        </p>
-                                    </div>
-                                </div>
-                            </div>    
-                        </div>
-
-                        <div style="padding-top: 3rem;"></div>
-
-
-                        <div class="col-12">
-                            <h1>Outras Skills</h1>
-                            <h2 class="lead text-justify" id="aboutmyskills">Aqui estão minhas breves habilidades que não tenho domínio completo, mas tenho prática e certo conhecimento. 
-                            </h2>
-                        </div>
-                        <div class="row row-cols-1 row-cols-md-3 g-4 justify-content-center" id="row-skills">
-                            <div class="col d-none">
-                                <div class="card">
-                                    <img src="assets/images/logos/Java-logo.png" class="img-fluid card-img-top"
-                                        alt="Java">
-                                    <div class="card-body">
-                                        <h5 class="card-title">Java</h5>
-                                        <p class="card-text">Conhecimentos das principais classes do Java, além de
-                                            conhecimento no Framework <b>Spring</b>.
-                                        </p>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="col">
-                                <div class="card">
-                                    <img src="assets/images/logos/flutter-logo.png" class="img-fluid card-img-top"
-                                        alt="Flutter">
-                                    <div class="card-body">
-                                        <h5 class="card-title">Flutter</h5>
-                                        <p class="card-text">Conhecimento para desenvolver aplicativos Mobiles Nativos e WebApps.
-                                    </div>
-                                </div>
-                            </div>
-                            
-                            <div class="col d-none">
-                                <div class="card">
-                                    <img src="assets/images/logos/Node-logo.png" class="img-fluid card-img-top"
-                                        alt="JavaScript (NodeJS)">
-                                    <div class="card-body">
-                                        <h5 class="card-title">Javascript</h5>
-                                        <p class="card-text">Conhecimentos das principais bibliotecas JavaScript como
-                                            <b>Express</b>, além de gerenciadores de dependências como <b>NPM</b>.
-                                    </div>
-                                </div>
-                            </div>
-                            
-                            <div class="col d-none">
-                                <div class="card">
-                                    <img src="assets/images/logos/PHP-logo.png" class="img-fluid card-img-top"
-                                        alt="PHP">
-                                    <div class="card-body">
-                                        <h5 class="card-title">PHP</h5>
-                                        <p class="card-text">Conhecimento sobre a base PHP e aprofundamento do
-                                            Framework <b>Laravel</b> e gerenciador de pacotes <b>Composer</b>.</p>
-                                    </div>
-                                </div>
-                            </div>
-                            
-                            <div class="col">
-                                <div class="card">
-                                    <img src="assets/images/logos/Docker-logo.png" class="img-fluid card-img-top"
-                                        alt="Docker Containers">
-                                    <div class="card-body">
-                                        <h5 class="card-title">Docker</h5>
-                                        <p class="card-text">Conhecimento base sobre Containers Docker e sua utilização
-                                            para criação de sistemas leves, distribuíveis e escaláveis.
-                                        </p>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="col">
-                                <div class="card">
-                                    <img src="assets/images/logos/nosql-logo.png" class="img-fluid card-img-top"
-                                        alt="MongoDB">
-                                    <div class="card-body">
-                                        <h5 class="card-title">Banco NoSQL</h5>
-                                        <p class="card-text">Conhecimento base sobre Banco de Dados não Relacional, como <b>MongoDB</b> e <b>Redis</b>
-                                        </p>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="col">
-                                <div class="card">
-                                    <img src="assets/images/logos/SharePoint-Logo.png" class="img-fluid card-img-top"
-                                        alt="Microsoft Sharepoint">
-                                    <div class="card-body">
-                                        <h5 class="card-title">Microsoft Sharepoint</h5>
-                                        <p class="card-text">Conhecimento para gerenciar as ferrementas do Sharepoint
-                                            como <b>UAC (controle de acesso)</b>, <b>Webparts</b> e <b>automações via
-                                                Powershell PnP</b>.
-                                        </p>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="col">
-                                <div class="card">
-                                    <img src="assets/images/logos/windows-server-logo.png" class="img-fluid card-img-top"
-                                        alt="Microsoft Windows Server">
-                                    <div class="card-body">
-                                        <h5 class="card-title">Windows Server</h5>
-                                        <p class="card-text">Conhecimento para gerenciar servidores e montagem de infraestrutura
-                                            como <b>Active Directory (AD)</b>, <b>Servidores DNS</b> e <b>Servidores Web IIS</b>.
-                                        </p>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="col">
-                                <div class="card">
-                                    <img src="assets/images/logos/Linux-logo.png" class="img-fluid card-img-top"
-                                        alt="Linux">
-                                    <div class="card-body">
-                                        <h5 class="card-title">Linux</h5>
-                                        <p class="card-text">Conhecimento para gerenciar as principais ferrementas do Linux assim como
-                                            configurar <b>aplicações</b> dos mais diversos tipos.
-                                        </p>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-
-                    </div>
-                    <br>
-                    <!-- 
-                
-                    PROJETOS
-                    
-                    -->
-                    <br>
-                    <div class="row">
-                        <div class="col-12">
-                            <h1>Projetos Pessoais</h1>
-                        </div>
-                        <div class="row row-cols-1 row-cols-md-2 g-4 justify-content-center">
-                            <div class="col">
-                                <div class="card">
-                                    <img src="assets/images/projects/arduino.jpg" class="card-img-top" alt="...">
-                                    <div class="card-body">
-                                        <h5 class="card-title">Arduino com Multímetro Bluetooth</h5>
-                                        <p class="card-text">Utilizando da Engenharia Reversa, a ideia é demonstrar os dados medidos no multímetro em uma tela OLED.
-                                            Projeto útil para eletricistas por exemplo.
-                                        </p>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="col">
-                                <div class="card">
-                                    <img src="assets/images/projects/bitcoin-tracker.jpg" class="card-img-top" alt="...">
-                                    <div class="card-body">
-                                        <h5 class="card-title">Rastreador de Preço de Bitcoin</h5>
-                                        <p class="card-text">Com ESP8266 Wi-Fi, consulta o preço do Bitcoin e atualiza em uma tela OLED.</p>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="col">
-                                <div class="card">
-                                    <img src="assets/images/projects/hoarde.jpg" class="card-img-top" alt="...">
-                                    <div class="card-body">
-                                        <h5 class="card-title">Projeto Hoarde</h5>
-                                        <p class="card-text">Um site de fácil interatividade para armazenar arquivos e compactá-los além de otimizar fotos e vídeos. Ainda em fase de atualização para ser lançado.
-                                        </p>
-                                    </div>
-                                </div>
-                            </div>
-                            
-                            <div class="col">
-                                <div class="card">
-                                    <img src="assets/images/projects/telegram-bot.jpg" class="card-img-top" alt="...">
-                                    <div class="card-body">
-                                        <h5 class="card-title">Telegram Bot</h5>
-                                        <p class="card-text">Projetos de desenvolvimento de aplicações ChatBot no Telegram. <br>
-                                            Por exemplo, realizei uma aplicação Bot capaz de converter <i>links</i> do YouTube em áudios. <i>(em Javascript)</i>
-                                        </p>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="col">
-                                <div class="card">
-                                    <img src="assets/images/projects/learning-cs-from-scratch.jpg" class="card-img-top" alt="...">
-                                    <div class="card-body">
-                                        <h5 class="card-title">Ciência da Computação de A a Z</h5>
-                                        <p class="card-text">Compilo todos os meus estudos e conhecimentos na minha breve página.
-                                            Por enquanto, estou guardando neste
-                                            <a href="https://bitners.github.io/CS-From-Scratch/" target="_blank" rel="noopener">repositório</a>.
-                                            
-                                        </p>
-                                    </div>
-                                </div>
-                            </div>
-                           
-
-                        </div>
-                    </div>
-
-                    <!-- 
-                
-                    CONTATOS
-                    
-                    -->
-                    <br><br>
-                    <div class="row">
-                        <div class="col-12">
-                            <h1>Contate-me</h1>
-
-                        </div>
-                        <div class="row">
-                            <div class="col-12 col-md-5">
-                                <h2 class="lead text-justify">
-                                    Sinta-se livre para me contatar pelos seguintes meios.
-                                </h2><br>
-                                <ul class="list-group" style=" margin: 0 auto;">
-                                    <li class="list-group-item list-group-item-action"><i class="lni lni-envelope"></i>
-                                        &nbsp; <a href="mailto:wesleyalvessilva@outlook.com.br">
-                                            wesleyalvessilva@outlook.com.br</a> </li>
-                                    
-                                    <li class="list-group-item list-group-item-action"><i class="lni lni-linkedin"></i>
-                                        &nbsp; <a href="https://www.linkedin.com/in/wesleysilva2/" target="_blank"
-                                            rel="noopener">Meu Linkedin</a></li>
-                                </ul><br>
-                                <h2 class="lead text-justify d-none">
-                                    Você também pode me contatar usando o formulário presente.
-                                </h2>
-                                <br>
-                            </div>
-
-
-                            <div class="col-12 col-md-7 d-none" id="col-contact-form">
-                                <form id="fs-frm" class="needs-validation" name="simple-contact-form"
-                                    accept-charset="utf-8" action="https://formspree.io/f/xpzkplqz" method="post">
-                                    <fieldset id="fs-frm-inputs">
-                                        <label class="form-label" for="full-name">Nome Completo</label>
-
-                                        <div class="input-group mb-3">
-                                            <span class="input-group-text" id="basic-addon1"><i
-                                                    class="lni lni-user"></i></span>
-
-                                            <input type="text" class="form-control" name="nome" id="full-name" required>
-
-                                        </div>
-
-
-                                        <div class="row">
-                                            <div class="col-6">
-                                                <label class="form-label" for="email-address">Endereço de E-mail</label>
-
-                                                <div class="input-group mb-3">
-                                                    <span class="input-group-text" id="basic-addon1">📧</span>
-
-                                                    <input class="form-control" type="email" name="email"
-                                                        id="email-address" required> </input>
-
-                                                </div>
-
-                                            </div>
-
-                                            <div class="col-6">
-                                                <label class="form-label" for="phone">Telefone</label>
-
-                                                <div class="input-group mb-3">
-                                                    <span class="input-group-text" id="basic-addon1">📞</span>
-
-                                                    <input class="form-control" type="text" name="telefone" id="phone"
-                                                        placeholder="(99) 99999-9999" required></input>
-                                                </div>
-
-
-                                            </div>
-                                        </div>
-
-
-                                        <label class="form-label" for="message">Messagem</label>
-                                        <textarea class="form-control" rows="5" name="messagem" id="message"
-                                            placeholder="" required=""></textarea>
-                                        <input type="hidden" name="_subject" id="email-subject"
-                                            value="Contact Form Submission">
-                                    </fieldset>
-                                    <br>
-                                    <input class="form-control btn btn-primary" style="max-width: 200px;" type="submit" value="Enviar">
-                                </form>
-                            </div>
-
-                        </div>
-                    </div>
-                </div>
-
-
-                <!-- FOOTER  -->
-
-                <footer class="footer-page">
-                    <svg viewBox="0 0 500 150" preserveAspectRatio="none" style="height: 100%; width: 100%;">
-                        <path d="M0.00,49.98 C113.15,177.13 271.49,-49.98 500.00,49.98 L500.00,0.00 L0.00,0.00 Z"
-                            style="stroke: none; fill: white;">
-                        </path>
-                    </svg>
-                </footer>
-            </div>
-
-        </div>
-    </div>
-</body>
-<script src="assets/js/jquery.min.js"></script>
-<script src="assets/js/jquery.inputmask.min.js"></script>
-<script src="assets/js/typed.js" defer></script>
-<script src="assets/js/bootstrap.bundle.min.js" defer></script>
-<script src="assets/js/main.js" defer></script>
-
-
-<script defer>
-
-    $(document).ready(function () {
-        var birthday = new Date(2000,7,23);
-        var ageDifUnixTs = Date.now() - birthday.getTime();
-        var ageDate = Math.abs(new Date(ageDifUnixTs).getFullYear() - 1970); 
-
-        $("#myAge").html(ageDate);
-
-    })
-
-    var behavior = function (val) {
-        return val.replace(/\D/g, '').length === 11 ? '(00) 00000-0000' : '(00) 0000-00009';
-    }, options = {
-        onKeyPress: function (val, e, field, options) {
-            field.mask(behavior.apply({}, arguments), options);
+  <script>
+    (function () {
+      try {
+        var q = new URLSearchParams(window.location.search).get("theme");
+        var t = q === "light" || q === "dark" ? q : localStorage.getItem("bitners-theme");
+        if (t === "light" || t === "dark") {
+          document.documentElement.setAttribute("data-theme", t);
         }
-    };
-    $('#phone').mask(behavior, options);
-</script>
+      } catch (_) {}
+    })();
+  </script>
 
+  <link rel="stylesheet" href="assets/css/style.css">
+
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Wesley Silva",
+      "alternateName": "BitNers",
+      "jobTitle": "Engenheiro Back-End",
+      "url": "https://bitners.github.io/portfolio/",
+      "image": "https://bitners.github.io/portfolio/assets/images/me.jpg",
+      "email": "mailto:wesleyalvessilva@outlook.com.br",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Rio de Janeiro",
+        "addressRegion": "RJ",
+        "addressCountry": "BR"
+      },
+      "alumniOf": {
+        "@type": "CollegeOrUniversity",
+        "name": "UNIAN - Universidade Anhanguera de Niterói"
+      },
+      "sameAs": [
+        "https://github.com/BitNers",
+        "https://www.linkedin.com/in/wesleysilva2/"
+      ],
+      "knowsAbout": [
+        "C#",
+        ".NET Core",
+        "ASP.NET Web API",
+        "Python",
+        "SQL Server",
+        "PostgreSQL",
+        "MongoDB",
+        "RabbitMQ",
+        "Docker",
+        "Linux"
+      ]
+    }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content" data-i18n="skip_content">Pular para o conteúdo principal</a>
+
+  <!-- Sticky Minimalist Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Wesley Silva — Início">
+        <span class="brand-prompt" aria-hidden="true">$</span>
+        <span>wesley.silva</span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Navegação principal">
+        <a class="nav-link" href="#experiencia" data-section-link="experiencia" data-i18n="nav_experience">Experiência</a>
+        <a class="nav-link" href="#projetos" data-section-link="projetos" data-i18n="nav_projects">Projetos</a>
+        <a class="nav-link" href="#stack" data-section-link="stack" data-i18n="nav_stack">Stack</a>
+        <a class="nav-link" href="#contato" data-section-link="contato" data-i18n="nav_contact">Contato</a>
+      </nav>
+
+      <div class="header-controls">
+        <div class="lang-switch" role="group" aria-label="Idioma">
+          <button type="button" class="lang-btn active" data-lang-btn="pt" aria-pressed="true">PT</button>
+          <button type="button" class="lang-btn" data-lang-btn="en" aria-pressed="false">EN</button>
+        </div>
+
+        <button
+          type="button"
+          id="theme-toggle"
+          class="icon-btn"
+          data-i18n-aria="aria_theme_toggle"
+          aria-label="Alternar tema claro e escuro"
+          aria-pressed="false"
+        >
+          <svg class="icon-svg theme-icon-moon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79z"></path>
+          </svg>
+          <svg class="icon-svg theme-icon-sun" viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+        </button>
+
+        <button
+          type="button"
+          id="menu-toggle"
+          class="icon-btn menu-toggle"
+          data-i18n-aria="aria_menu_toggle"
+          aria-label="Abrir menu de navegação"
+          aria-expanded="false"
+          aria-controls="nav-mobile"
+        >
+          <svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7"></line>
+            <line x1="4" y1="12" x2="20" y2="12"></line>
+            <line x1="4" y1="17" x2="20" y2="17"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <nav id="nav-mobile" class="nav-mobile" aria-label="Navegação mobile">
+      <div class="nav-mobile-list">
+        <a class="nav-link" href="#experiencia" data-section-link="experiencia" data-i18n="nav_experience">Experiência</a>
+        <a class="nav-link" href="#projetos" data-section-link="projetos" data-i18n="nav_projects">Projetos</a>
+        <a class="nav-link" href="#stack" data-section-link="stack" data-i18n="nav_stack">Stack</a>
+        <a class="nav-link" href="#contato" data-section-link="contato" data-i18n="nav_contact">Contato</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <!-- 1. Hero -->
+    <section id="top" class="hero">
+      <div class="container">
+        <div class="hero-top-row">
+          <span class="terminal-pill">
+            <span class="prompt" aria-hidden="true">$</span>
+            <span>whoami</span>
+            <span aria-hidden="true">·</span>
+            <span data-i18n="hero_location">Rio de Janeiro, BR</span>
+          </span>
+          <span class="status-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span data-i18n="hero_status">Aberto a desafios Back-End Sênior</span>
+          </span>
+        </div>
+
+        <div class="hero-identity">
+          <img
+            class="hero-avatar"
+            src="assets/images/me.jpg"
+            alt="Retrato de Wesley Silva"
+            width="82"
+            height="82"
+            decoding="async"
+          >
+          <div class="hero-name-group">
+            <p class="hero-name">Wesley Silva</p>
+            <p class="hero-role" data-i18n="hero_role">Engenheiro Back-End · C# (.NET), Python &amp; Dados</p>
+          </div>
+        </div>
+
+        <h1 class="hero-headline" data-i18n="hero_headline">
+          Arquitetura Back-End, integrações regulatórias e performance de dados para sistemas em produção.
+        </h1>
+
+        <p class="hero-description" data-i18n="hero_description">
+          Mais de 7 anos em TI e Engenharia de Software. Especialista em projetar e sustentar APIs em C# (.NET Core), fluxos assíncronos com RabbitMQ, automações em Python e tuning de bancos SQL e NoSQL.
+        </p>
+
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#projetos">
+            <span data-i18n="hero_cta_projects">Ver Projetos</span>
+            <svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true">
+              <line x1="5" y1="12" x2="19" y2="12"></line>
+              <polyline points="12 5 19 12 12 19"></polyline>
+            </svg>
+          </a>
+
+          <a class="btn btn-secondary" href="assets/docs/cv-wesley-2024.pdf" data-cv-link target="_blank" rel="noopener noreferrer">
+            <svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+              <polyline points="14 2 14 8 20 8"></polyline>
+              <line x1="12" y1="18" x2="12" y2="12"></line>
+              <polyline points="9 15 12 18 15 15"></polyline>
+            </svg>
+            <span data-i18n="hero_cta_cv">Baixar CV</span>
+          </a>
+
+          <div class="hero-socials" aria-label="Links sociais">
+            <a class="social-link" href="https://github.com/BitNers" target="_blank" rel="noopener noreferrer">
+              <svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+              </svg>
+              <span>GitHub</span>
+            </a>
+
+            <a class="social-link" href="https://www.linkedin.com/in/wesleysilva2/" target="_blank" rel="noopener noreferrer">
+              <svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                <rect x="2" y="9" width="4" height="12"></rect>
+                <circle cx="4" cy="4" r="2"></circle>
+              </svg>
+              <span>LinkedIn</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="proof-bar" aria-label="Destaques profissionais">
+          <div class="proof-item">
+            <span class="proof-value" data-i18n="proof_exp_val">7+ anos</span>
+            <span class="proof-label" data-i18n="proof_exp_lbl">TI &amp; Engenharia (2019–Atual)</span>
+          </div>
+          <div class="proof-item">
+            <span class="proof-value" data-i18n="proof_stack_val">.NET · Python · SQL</span>
+            <span class="proof-label" data-i18n="proof_stack_lbl">APIs, automação e tuning</span>
+          </div>
+          <div class="proof-item">
+            <span class="proof-value" data-i18n="proof_domain_val">RabbitMQ · ANTT/AGERBA</span>
+            <span class="proof-label" data-i18n="proof_domain_lbl">Integrações &amp; mensageria</span>
+          </div>
+          <div class="proof-item">
+            <span class="proof-value" data-i18n="proof_edu_val">B.Sc. Computação</span>
+            <span class="proof-label" data-i18n="proof_edu_lbl">UNIAN · Rio de Janeiro</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Experiência Profissional -->
+    <section id="experiencia" class="section" data-nav-section>
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow" data-i18n="exp_eyebrow">$ cat ./experiencia.log</span>
+          <h2 class="section-title" data-i18n="exp_title">Experiência Profissional</h2>
+          <p class="section-subtitle" data-i18n="exp_subtitle">
+            Trajetória construída em ambientes de alta exigência operacional — da infraestrutura de pesquisas nacionais no IBGE a sistemas críticos de concessões rodoviárias em .NET.
+          </p>
+        </div>
+
+        <div class="timeline">
+          <!-- Fadami -->
+          <article class="timeline-item current">
+            <span class="timeline-marker" aria-hidden="true"></span>
+            <div class="timeline-head">
+              <div>
+                <h3 class="timeline-role" data-i18n="exp1_role">Analista de Desenvolvimento de Sistemas (Back-End .NET)</h3>
+                <p class="timeline-company" data-i18n="exp1_company">Fadami — Software &amp; Innovation</p>
+              </div>
+              <div class="timeline-meta">
+                <span data-i18n="exp1_period">Mar 2023 — Atual</span>
+                <span data-i18n="exp1_location">Rio de Janeiro, RJ</span>
+              </div>
+            </div>
+
+            <ul class="timeline-bullets">
+              <li data-i18n-html="exp1_b1"><strong>Sistemas críticos para concessionárias de rodovias:</strong> desenvolvimento e evolução de aplicações web e APIs em C# (.NET Core) voltadas à gestão operacional e manutenção.</li>
+              <li data-i18n-html="exp1_b2"><strong>Integrações regulatórias e de arrecadação:</strong> arquitetura e sustentação de integrações com operadoras de serviço de arrecadação e agências reguladoras nacionais e estaduais (ANTT e AGERBA).</li>
+              <li data-i18n-html="exp1_b3"><strong>Mensageria, persistência híbrida e produção:</strong> desenvolvimento e melhorias com RabbitMQ, MongoDB e bancos relacionais, além de gerenciamento e monitoramento em servidores Linux (systemd) e Windows Server.</li>
+            </ul>
+
+            <div class="tag-list">
+              <span class="tag tag-accent">C# / .NET Core</span>
+              <span class="tag">RabbitMQ</span>
+              <span class="tag">MongoDB</span>
+              <span class="tag">SQL</span>
+              <span class="tag">Linux (systemd)</span>
+              <span class="tag">ANTT / AGERBA</span>
+            </div>
+          </article>
+
+          <!-- MyCloud Software -->
+          <article class="timeline-item">
+            <span class="timeline-marker" aria-hidden="true"></span>
+            <div class="timeline-head">
+              <div>
+                <h3 class="timeline-role" data-i18n="exp2_role">Analista de Desenvolvimento de Sistemas</h3>
+                <p class="timeline-company" data-i18n="exp2_company">MyCloud Software</p>
+              </div>
+              <div class="timeline-meta">
+                <span data-i18n="exp2_period">Jun 2021 — Dez 2022</span>
+                <span data-i18n="exp2_location">Rio de Janeiro, RJ</span>
+              </div>
+            </div>
+
+            <ul class="timeline-bullets">
+              <li data-i18n-html="exp2_b1"><strong>Sistemas corporativos e ecossistema ERP:</strong> desenvolvimento, manutenção evolutiva e suporte em aplicações C# (.NET Framework) integradas a fluxos de ERP, BackOffice e SAP.</li>
+              <li data-i18n-html="exp2_b2"><strong>Performance em SQL Server:</strong> modelagem, melhorias estruturais e otimização de consultas críticas com análise de planos de execução em Microsoft SQL Server.</li>
+              <li data-i18n-html="exp2_b3"><strong>Mobile corporativo e infraestrutura:</strong> manutenção de aplicativos móveis nativos e híbridos (Flutter, Java para Android e WebView) e sustentação de ambiente de servidores e redes.</li>
+            </ul>
+
+            <div class="tag-list">
+              <span class="tag">C# / .NET Framework</span>
+              <span class="tag">SQL Server</span>
+              <span class="tag">ERP / BackOffice / SAP</span>
+              <span class="tag">Flutter</span>
+              <span class="tag">Java Android</span>
+            </div>
+          </article>
+
+          <!-- IBGE -->
+          <article class="timeline-item">
+            <span class="timeline-marker" aria-hidden="true"></span>
+            <div class="timeline-head">
+              <div>
+                <h3 class="timeline-role" data-i18n="exp3_role">Estagiário — Equipe de Gerência de TI em Produção</h3>
+                <p class="timeline-company" data-i18n="exp3_company">IBGE — Instituto Brasileiro de Geografia e Estatística</p>
+              </div>
+              <div class="timeline-meta">
+                <span data-i18n="exp3_period">Jun 2019 — Jun 2021</span>
+                <span data-i18n="exp3_location">Rio de Janeiro, RJ</span>
+              </div>
+            </div>
+
+            <ul class="timeline-bullets">
+              <li data-i18n-html="exp3_b1"><strong>Operação de sistemas em escala nacional:</strong> suporte e monitoramento de ambientes de produção que sustentam pesquisas nacionais estratégicas (Censo Demográfico e PNADC).</li>
+              <li data-i18n-html="exp3_b2"><strong>Automação operacional:</strong> criação de scripts e serviços automatizados em Python, PowerShell e Shell Script para acelerar deploys e rotinas das equipes de TI.</li>
+              <li data-i18n-html="exp3_b3"><strong>Banco de dados e documentação:</strong> prática operacional em PostgreSQL, criação de manuais técnicos padronizados e manutenção de portais corporativos internos.</li>
+            </ul>
+
+            <div class="tag-list">
+              <span class="tag">Python</span>
+              <span class="tag">PostgreSQL</span>
+              <span class="tag">PowerShell</span>
+              <span class="tag">Shell Script</span>
+              <span class="tag">Monitoramento</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Projetos & Estudos de Caso -->
+    <section id="projetos" class="section" data-nav-section>
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow" data-i18n="proj_eyebrow">$ ls ./estudos-de-caso</span>
+          <h2 class="section-title" data-i18n="proj_title">Projetos &amp; Estudos de Caso</h2>
+          <p class="section-subtitle" data-i18n="proj_subtitle">
+            Seleção de arquitetura em produção, APIs open-source e engenharia reversa — estruturados em problema, decisões técnicas e resultado.
+          </p>
+        </div>
+
+        <div class="filter-bar" role="group" aria-label="Filtrar estudos de caso por área">
+          <button type="button" class="filter-btn active" data-filter="all" aria-pressed="true" data-i18n="filter_all">Todos (4)</button>
+          <button type="button" class="filter-btn" data-filter="backend" aria-pressed="false" data-i18n="filter_backend">Back-End &amp; .NET</button>
+          <button type="button" class="filter-btn" data-filter="data" aria-pressed="false" data-i18n="filter_data">Dados &amp; Automação</button>
+          <button type="button" class="filter-btn" data-filter="hardware" aria-pressed="false" data-i18n="filter_hardware">Engenharia Reversa</button>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Case 1: Regulatory Integrations & RabbitMQ -->
+          <article class="project-card" data-category="backend">
+            <div>
+              <div class="project-badges">
+                <span class="tag tag-accent" data-i18n="p1_badge">Back-End &amp; Mensageria</span>
+                <span class="project-context" data-i18n="p1_ctx">Produção · Código Proprietário</span>
+              </div>
+              <h3 class="project-title" data-i18n="p1_title">Integração Regulatória &amp; Mensageria para Operação Rodoviária</h3>
+
+              <div class="case-breakdown">
+                <p class="case-row">
+                  <span class="case-label" data-i18n="lbl_problem">Problema:</span>
+                  <span data-i18n="p1_problem">Sincronizar eventos operacionais e transações de arrecadação entre concessionárias, operadoras e agências reguladoras (ANTT, AGERBA) sem gargalos ou perda de dados em falhas externas.</span>
+                </p>
+                <p class="case-row">
+                  <span class="case-label" data-i18n="lbl_decisions">Decisões:</span>
+                  <span data-i18n="p1_decisions">Desacoplamento assíncrono via RabbitMQ, serviços C# (.NET Core) sob daemons systemd em Linux e persistência híbrida combinando bancos SQL e MongoDB para rastreabilidade.</span>
+                </p>
+                <p class="case-row">
+                  <span class="case-label" data-i18n="lbl_result">Resultado:</span>
+                  <span data-i18n="p1_result">Pipeline resiliente a instabilidades de terceiros, auditoria ponta a ponta dos envios regulatórios e operação estável monitorada em produção.</span>
+                </p>
+              </div>
+
+              <div class="tag-list">
+                <span class="tag">C#</span>
+                <span class="tag">.NET Core</span>
+                <span class="tag">RabbitMQ</span>
+                <span class="tag">MongoDB</span>
+                <span class="tag">SQL</span>
+                <span class="tag">Linux systemd</span>
+              </div>
+            </div>
+
+            <div class="project-footer">
+              <button type="button" class="card-action" data-case-open="highway-integrations">
+                <svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true">
+                  <rect x="3" y="3" width="7" height="7"></rect>
+                  <rect x="14" y="3" width="7" height="7"></rect>
+                  <rect x="14" y="14" width="7" height="7"></rect>
+                  <rect x="3" y="14" width="7" height="7"></rect>
+                </svg>
+                <span data-i18n="btn_details">Arquitetura &amp; Detalhes</span>
+              </button>
+            </div>
+          </article>
+
+          <!-- Case 2: NotesAPI (Open Source .NET 7 + OpenIddict) -->
+          <article class="project-card" data-category="backend">
+            <div>
+              <div class="project-badges">
+                <span class="tag tag-accent" data-i18n="p2_badge">Back-End &amp; Segurança</span>
+                <span class="project-context" data-i18n="p2_ctx">Open Source · C# .NET 7</span>
+              </div>
+              <h3 class="project-title" data-i18n="p2_title">NotesAPI — Identidade OpenID Connect &amp; Web API em .NET</h3>
+
+              <div class="case-breakdown">
+                <p class="case-row">
+                  <span class="case-label" data-i18n="lbl_problem">Problema:</span>
+                  <span data-i18n="p2_problem">Construir uma API RESTful multiusuário com autenticação e autorização aderentes a padrões abertos de mercado, eliminando controles frágeis de sessão.</span>
+                </p>
+                <p class="case-row">
+                  <span class="case-label" data-i18n="lbl_decisions">Decisões:</span>
+                  <span data-i18n="p2_decisions">Separação entre servidor de identidade (OpenIddict / OAuth 2.0 + OIDC) e API de recursos em ASP.NET Core 7, validação stateless via JWT e persistência com Entity Framework Core em SQL Server.</span>
+                </p>
+                <p class="case-row">
+                  <span class="case-label" data-i18n="lbl_result">Resultado:</span>
+                  <span data-i18n="p2_result">Base arquitetural modular com isolamento de dados por usuário, emissão padronizada de tokens e documentação de requisições pronta para integração.</span>
+                </p>
+              </div>
+
+              <div class="tag-list">
+                <span class="tag">C#</span>
+                <span class="tag">ASP.NET Core 7</span>
+                <span class="tag">OpenIddict</span>
+                <span class="tag">JWT / OIDC</span>
+                <span class="tag">EF Core</span>
+                <span class="tag">SQL Server</span>
+              </div>
+            </div>
+
+            <div class="project-footer">
+              <button type="button" class="card-action" data-case-open="notes-api">
+                <svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true">
+                  <rect x="3" y="3" width="7" height="7"></rect>
+                  <rect x="14" y="3" width="7" height="7"></rect>
+                  <rect x="14" y="14" width="7" height="7"></rect>
+                  <rect x="3" y="14" width="7" height="7"></rect>
+                </svg>
+                <span data-i18n="btn_details">Arquitetura &amp; Detalhes</span>
+              </button>
+              <a class="card-action card-action-ghost" href="https://github.com/BitNers/NotesAPI" target="_blank" rel="noopener noreferrer">
+                <svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+                </svg>
+                <span data-i18n="btn_github">Código no GitHub</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Case 3: SQL Server Query Tuning & Python Automation -->
+          <article class="project-card" data-category="data">
+            <div>
+              <div class="project-badges">
+                <span class="tag tag-accent" data-i18n="p3_badge">Dados &amp; Automação</span>
+                <span class="project-context" data-i18n="p3_ctx">Produção · SQL &amp; Python</span>
+              </div>
+              <h3 class="project-title" data-i18n="p3_title">Tuning de Consultas SQL Server &amp; Automação Operacional</h3>
+
+              <div class="case-breakdown">
+                <p class="case-row">
+                  <span class="case-label" data-i18n="lbl_problem">Problema:</span>
+                  <span data-i18n="p3_problem">Consultas pesadas de ERP/BackOffice sofriam degradação em produção, enquanto deploys e verificações de servidores dependiam de rotinas manuais repetitivas.</span>
+                </p>
+                <p class="case-row">
+                  <span class="case-label" data-i18n="lbl_decisions">Decisões:</span>
+                  <span data-i18n="p3_decisions">Diagnóstico via Execution Plans no SQL Server (refatoração de joins e índices críticos) aliado a automações em Python, PowerShell e Shell Script com containers Docker.</span>
+                </p>
+                <p class="case-row">
+                  <span class="case-label" data-i18n="lbl_result">Resultado:</span>
+                  <span data-i18n="p3_result">Menor contenção nas rotinas críticas de banco de dados, previsibilidade operacional e redução de erro humano em tarefas recorrentes de produção.</span>
+                </p>
+              </div>
+
+              <div class="tag-list">
+                <span class="tag">SQL Server</span>
+                <span class="tag">PostgreSQL</span>
+                <span class="tag">Execution Plans</span>
+                <span class="tag">Python</span>
+                <span class="tag">PowerShell</span>
+                <span class="tag">Docker</span>
+              </div>
+            </div>
+
+            <div class="project-footer">
+              <button type="button" class="card-action" data-case-open="sql-python-ops">
+                <svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true">
+                  <rect x="3" y="3" width="7" height="7"></rect>
+                  <rect x="14" y="3" width="7" height="7"></rect>
+                  <rect x="14" y="14" width="7" height="7"></rect>
+                  <rect x="3" y="14" width="7" height="7"></rect>
+                </svg>
+                <span data-i18n="btn_details">Arquitetura &amp; Detalhes</span>
+              </button>
+            </div>
+          </article>
+
+          <!-- Case 4: Hardware Reverse Engineering Showcase -->
+          <article class="project-card" data-category="hardware">
+            <div>
+              <div class="project-badges">
+                <span class="tag tag-accent" data-i18n="p4_badge">Engenharia Reversa &amp; IoT</span>
+                <span class="project-context" data-i18n="p4_ctx">Hardware · C/C++ Embarcado</span>
+              </div>
+              <h3 class="project-title" data-i18n="p4_title">Engenharia Reversa de Protocolo Bluetooth em Multímetro Digital</h3>
+
+              <div class="case-breakdown">
+                <p class="case-row">
+                  <span class="case-label" data-i18n="lbl_problem">Problema:</span>
+                  <span data-i18n="p4_problem">Multímetros Bluetooth comerciais usam protocolos proprietários fechados, impedindo leitura remota independente em visores dedicados de campo.</span>
+                </p>
+                <p class="case-row">
+                  <span class="case-label" data-i18n="lbl_decisions">Decisões:</span>
+                  <span data-i18n="p4_decisions">Captura e engenharia reversa dos pacotes Bluetooth/seriais do equipamento, decodificação bit a bit de escala, sinal e unidade em C/C++ (Arduino) com exibição em tela OLED I2C.</span>
+                </p>
+                <p class="case-row">
+                  <span class="case-label" data-i18n="lbl_result">Resultado:</span>
+                  <span data-i18n="p4_result">Telemetria em tempo real sem depender do aplicativo proprietário, provando domínio de diagnóstico de baixo nível e protocolos binários.</span>
+                </p>
+              </div>
+
+              <div class="tag-list">
+                <span class="tag">C/C++</span>
+                <span class="tag">Arduino</span>
+                <span class="tag">Engenharia Reversa</span>
+                <span class="tag">BLE / Serial</span>
+                <span class="tag">OLED I2C</span>
+              </div>
+            </div>
+
+            <div class="project-footer">
+              <button type="button" class="card-action" data-case-open="ble-multimeter">
+                <svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true">
+                  <rect x="3" y="3" width="7" height="7"></rect>
+                  <rect x="14" y="3" width="7" height="7"></rect>
+                  <rect x="14" y="14" width="7" height="7"></rect>
+                  <rect x="3" y="14" width="7" height="7"></rect>
+                </svg>
+                <span data-i18n="btn_details">Arquitetura &amp; Detalhes</span>
+              </button>
+              <a class="card-action card-action-ghost" href="https://github.com/BitNers?tab=repositories" target="_blank" rel="noopener noreferrer">
+                <svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+                </svg>
+                <span data-i18n="btn_github">Código no GitHub</span>
+              </a>
+            </div>
+          </article>
+        </div>
+
+        <div class="projects-more">
+          <span data-i18n="proj_more_text">Quer ver mais código-fonte, experimentos com Docker/Express e estudos contínuos?</span>
+          <a class="inline-link" href="https://github.com/BitNers" target="_blank" rel="noopener noreferrer">
+            <span data-i18n="proj_more_link">Explorar repositórios no GitHub</span>
+            <svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true">
+              <line x1="7" y1="17" x2="17" y2="7"></line>
+              <polyline points="7 7 17 7 17 17"></polyline>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Stack Técnica -->
+    <section id="stack" class="section" data-nav-section>
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow" data-i18n="stack_eyebrow">$ cat ./stack.json</span>
+          <h2 class="section-title" data-i18n="stack_title">Stack Técnica por Domínio</h2>
+          <p class="section-subtitle" data-i18n="stack_subtitle">
+            Tecnologias aplicadas em sistemas reais de produção, organizadas por camada de arquitetura e responsabilidade operacional.
+          </p>
+        </div>
+
+        <div class="stack-grid">
+          <article class="stack-card">
+            <div class="stack-card-head">
+              <span class="stack-icon" aria-hidden="true">
+                <svg class="icon-svg" viewBox="0 0 24 24">
+                  <polyline points="16 18 22 12 16 6"></polyline>
+                  <polyline points="8 6 2 12 8 18"></polyline>
+                </svg>
+              </span>
+              <h3 class="stack-domain" data-i18n="stack1_title">Back-End &amp; Arquitetura</h3>
+            </div>
+            <p class="stack-desc" data-i18n="stack1_desc">
+              Design de APIs REST, serviços distribuídos, autenticação baseada em padrões abertos e integrações críticas.
+            </p>
+            <div class="tag-list">
+              <span class="tag tag-accent">C#</span>
+              <span class="tag tag-accent">.NET Core / .NET 7+</span>
+              <span class="tag">.NET Framework</span>
+              <span class="tag">ASP.NET Web API</span>
+              <span class="tag">Entity Framework Core</span>
+              <span class="tag tag-accent">Python</span>
+              <span class="tag">REST &amp; Integrações</span>
+              <span class="tag">OpenIddict / OAuth2 &amp; JWT</span>
+            </div>
+          </article>
+
+          <article class="stack-card">
+            <div class="stack-card-head">
+              <span class="stack-icon" aria-hidden="true">
+                <svg class="icon-svg" viewBox="0 0 24 24">
+                  <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
+                  <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"></path>
+                  <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path>
+                </svg>
+              </span>
+              <h3 class="stack-domain" data-i18n="stack2_title">Dados, Tuning &amp; Mensageria</h3>
+            </div>
+            <p class="stack-desc" data-i18n="stack2_desc">
+              Modelagem relacional, análise de planos de execução, persistência NoSQL e processamento assíncrono em filas.
+            </p>
+            <div class="tag-list">
+              <span class="tag tag-accent">SQL Server</span>
+              <span class="tag tag-accent">PostgreSQL</span>
+              <span class="tag">MySQL</span>
+              <span class="tag tag-accent">Query Tuning &amp; Execution Plans</span>
+              <span class="tag">MongoDB</span>
+              <span class="tag">Redis</span>
+              <span class="tag tag-accent">RabbitMQ</span>
+            </div>
+          </article>
+
+          <article class="stack-card">
+            <div class="stack-card-head">
+              <span class="stack-icon" aria-hidden="true">
+                <svg class="icon-svg" viewBox="0 0 24 24">
+                  <rect x="2" y="2" width="20" height="8" rx="2" ry="2"></rect>
+                  <rect x="2" y="14" width="20" height="8" rx="2" ry="2"></rect>
+                  <line x1="6" y1="6" x2="6.01" y2="6"></line>
+                  <line x1="6" y1="18" x2="6.01" y2="18"></line>
+                </svg>
+              </span>
+              <h3 class="stack-domain" data-i18n="stack3_title">Infraestrutura, Linux &amp; DevOps</h3>
+            </div>
+            <p class="stack-desc" data-i18n="stack3_desc">
+              Sustentação de serviços em produção, conteinerização, daemons systemd, monitoramento e scripts de automação.
+            </p>
+            <div class="tag-list">
+              <span class="tag">Docker &amp; Compose</span>
+              <span class="tag">Linux (systemd / Bash)</span>
+              <span class="tag">PowerShell</span>
+              <span class="tag">Git &amp; Automação</span>
+              <span class="tag">Monitoramento</span>
+              <span class="tag">AWS / Azure</span>
+            </div>
+          </article>
+
+          <article class="stack-card">
+            <div class="stack-card-head">
+              <span class="stack-icon" aria-hidden="true">
+                <svg class="icon-svg" viewBox="0 0 24 24">
+                  <rect x="4" y="4" width="16" height="16" rx="2" ry="2"></rect>
+                  <rect x="9" y="9" width="6" height="6"></rect>
+                  <line x1="9" y1="1" x2="9" y2="4"></line>
+                  <line x1="15" y1="1" x2="15" y2="4"></line>
+                  <line x1="9" y1="20" x2="9" y2="23"></line>
+                  <line x1="15" y1="20" x2="15" y2="23"></line>
+                  <line x1="20" y1="9" x2="23" y2="9"></line>
+                  <line x1="20" y1="14" x2="23" y2="14"></line>
+                  <line x1="1" y1="9" x2="4" y2="9"></line>
+                  <line x1="1" y1="14" x2="4" y2="14"></line>
+                </svg>
+              </span>
+              <h3 class="stack-domain" data-i18n="stack4_title">Engenharia Complementar</h3>
+            </div>
+            <p class="stack-desc" data-i18n="stack4_desc">
+              Desenvolvimento multiplataforma, serviços auxiliares e prototipação de baixo nível com hardware e protocolos.
+            </p>
+            <div class="tag-list">
+              <span class="tag">Node.js / Express</span>
+              <span class="tag">Flutter</span>
+              <span class="tag">Java (Android)</span>
+              <span class="tag">C/C++ Embarcado</span>
+              <span class="tag">Engenharia Reversa</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Sobre & Notas Técnicas -->
+    <section id="sobre" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow" data-i18n="about_eyebrow">$ cat ./sobre.md</span>
+          <h2 class="section-title" data-i18n="about_title">Sobre &amp; Notas Técnicas</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-copy">
+            <p data-i18n-html="about_p1">
+              Sou <strong>Wesley Silva</strong>, engenheiro back-end baseado no Rio de Janeiro e Bacharel em <strong>Ciência da Computação</strong> pela UNIAN. Construí minha carreira com o pé na operação real — começando na Gerência de TI em Produção do IBGE e evoluindo para arquitetura e sustentação de sistemas corporativos e integrações regulatórias em .NET.
+            </p>
+            <p data-i18n="about_p2">
+              Gosto de resolver problemas onde engenharia e confiabilidade se encontram: consultas SQL bem ajustadas, serviços desacoplados com mensageria previsível, automações que eliminam trabalho manual e documentação clara para o time.
+            </p>
+
+            <div class="credentials-grid">
+              <div class="credential-box">
+                <p class="credential-label" data-i18n="cred_edu_label">Formação</p>
+                <p class="credential-title" data-i18n="cred_edu_title">Bacharel em Ciência da Computação</p>
+                <p class="credential-sub" data-i18n="cred_edu_sub">UNIAN — Niterói, RJ · 2018 – 2021</p>
+              </div>
+
+              <div class="credential-box">
+                <p class="credential-label" data-i18n="cred_lang_label">Idiomas</p>
+                <p class="credential-title" data-i18n="cred_lang_title">Português (Nativo) · Inglês (B2 / C1 Leitura)</p>
+                <p class="credential-sub" data-i18n="cred_lang_sub">Comunicação técnica oral e escrita · Espanhol (Leitura B1)</p>
+              </div>
+            </div>
+          </div>
+
+          <aside class="notes-card">
+            <div>
+              <span class="tag tag-accent" data-i18n="notes_badge">Notas Técnicas · Open Source</span>
+            </div>
+            <h3 class="notes-title" data-i18n="notes_title">Ciência da Computação de A a Z</h3>
+            <p class="notes-desc" data-i18n="notes_desc">
+              Repositório público e página de estudos onde compilo fundamentos essenciais de Ciência da Computação — estruturas, algoritmos, redes e conceitos base explicados de forma didática.
+            </p>
+            <div class="notes-actions">
+              <a class="card-action" href="https://bitners.github.io/CS-From-Scratch/" target="_blank" rel="noopener noreferrer">
+                <span data-i18n="notes_cta_site">Acessar notas</span>
+                <svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true">
+                  <line x1="7" y1="17" x2="17" y2="7"></line>
+                  <polyline points="7 7 17 7 17 17"></polyline>
+                </svg>
+              </a>
+              <a class="card-action card-action-ghost" href="https://github.com/BitNers/CS-From-Scratch" target="_blank" rel="noopener noreferrer">
+                <span data-i18n="notes_cta_repo">Ver repositório</span>
+              </a>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Contato Sem Atrito -->
+    <section id="contato" class="section" data-nav-section>
+      <div class="container">
+        <div class="contact-box">
+          <div class="contact-lead">
+            <span class="section-eyebrow" data-i18n="contact_eyebrow">$ echo $CONTACT</span>
+            <h2 class="contact-title" data-i18n="contact_title">Vamos conversar sobre engenharia ou novas oportunidades?</h2>
+            <p class="contact-subtitle" data-i18n="contact_subtitle">
+              Sem formulários longos ou telefone obrigatório. Copie meu e-mail com um clique ou conecte-se diretamente pelo LinkedIn e GitHub.
+            </p>
+          </div>
+
+          <div class="email-bar">
+            <span class="email-address">wesleyalvessilva@outlook.com.br</span>
+            <div class="email-actions">
+              <button type="button" id="copy-email-btn" class="btn btn-primary btn-copy">
+                <svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true">
+                  <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                  <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                </svg>
+                <span id="copy-email-label" data-i18n="btn_copy_email">Copiar e-mail</span>
+              </button>
+
+              <a class="btn btn-secondary" href="mailto:wesleyalvessilva@outlook.com.br">
+                <svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                  <polyline points="22,6 12,13 2,6"></polyline>
+                </svg>
+                <span data-i18n="btn_open_mail">Enviar e-mail</span>
+              </a>
+            </div>
+          </div>
+
+          <span id="copy-live-region" class="sr-only" aria-live="polite"></span>
+
+          <div class="contact-links">
+            <a class="contact-card" href="https://www.linkedin.com/in/wesleysilva2/" target="_blank" rel="noopener noreferrer">
+              <div class="contact-card-left">
+                <svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                  <rect x="2" y="9" width="4" height="12"></rect>
+                  <circle cx="4" cy="4" r="2"></circle>
+                </svg>
+                <div>
+                  <p class="contact-card-title">LinkedIn</p>
+                  <p class="contact-card-sub" data-i18n="contact_linkedin_sub">linkedin.com/in/wesleysilva2</p>
+                </div>
+              </div>
+              <svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true">
+                <line x1="7" y1="17" x2="17" y2="7"></line>
+                <polyline points="7 7 17 7 17 17"></polyline>
+              </svg>
+            </a>
+
+            <a class="contact-card" href="https://github.com/BitNers" target="_blank" rel="noopener noreferrer">
+              <div class="contact-card-left">
+                <svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+                </svg>
+                <div>
+                  <p class="contact-card-title">GitHub</p>
+                  <p class="contact-card-sub" data-i18n="contact_github_sub">github.com/BitNers</p>
+                </div>
+              </div>
+              <svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true">
+                <line x1="7" y1="17" x2="17" y2="7"></line>
+                <polyline points="7 7 17 7 17 17"></polyline>
+              </svg>
+            </a>
+
+            <a class="contact-card" href="assets/docs/cv-wesley-2024.pdf" data-cv-link target="_blank" rel="noopener noreferrer">
+              <div class="contact-card-left">
+                <svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                  <polyline points="14 2 14 8 20 8"></polyline>
+                </svg>
+                <div>
+                  <p class="contact-card-title" data-i18n="contact_cv_title">Currículo em PDF</p>
+                  <p class="contact-card-sub" data-i18n="contact_cv_sub">cv-wesley-2024.pdf</p>
+                </div>
+              </div>
+              <svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true">
+                <line x1="7" y1="17" x2="17" y2="7"></line>
+                <polyline points="7 7 17 7 17 17"></polyline>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p data-i18n="footer_copy">© 2026 Wesley Silva (BitNers) · Rio de Janeiro, Brasil</p>
+      <p class="footer-meta" data-i18n="footer_tech">HTML semântico · CSS moderno · Zero frameworks pesados</p>
+    </div>
+  </footer>
+
+  <!-- Accessible Case Study Modal -->
+  <dialog id="case-modal" class="case-modal" aria-labelledby="modal-title">
+    <div class="modal-header">
+      <div>
+        <span id="modal-badge" class="tag tag-accent"></span>
+        <h3 id="modal-title" class="modal-title"></h3>
+      </div>
+      <button type="button" class="icon-btn" data-modal-close data-i18n-aria="modal_close" aria-label="Fechar">
+        <svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+
+    <div class="modal-body">
+      <img id="modal-image" class="modal-image" alt="" hidden>
+
+      <div class="flow-box">
+        <p id="modal-flow-title" class="flow-title">Fluxo de Arquitetura</p>
+        <div id="modal-flow" class="flow-diagram"></div>
+      </div>
+
+      <div class="modal-section">
+        <h4 id="modal-problem-h">1. Contexto &amp; Problema</h4>
+        <p id="modal-problem"></p>
+      </div>
+
+      <div class="modal-section">
+        <h4 id="modal-decisions-h">2. Decisões Técnicas</h4>
+        <p id="modal-decisions"></p>
+      </div>
+
+      <div class="modal-section">
+        <h4 id="modal-stack-h">3. Stack &amp; Ferramentas</h4>
+        <div id="modal-tags" class="tag-list"></div>
+      </div>
+
+      <div class="modal-section">
+        <h4 id="modal-result-h">4. Resultado &amp; Impacto</h4>
+        <p id="modal-result"></p>
+      </div>
+    </div>
+
+    <div class="modal-footer">
+      <a id="modal-repo-link" class="btn btn-primary" href="#" target="_blank" rel="noopener noreferrer" hidden>
+        <span>Código no GitHub</span>
+        <svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true">
+          <line x1="7" y1="17" x2="17" y2="7"></line>
+          <polyline points="7 7 17 7 17 17"></polyline>
+        </svg>
+      </a>
+      <span id="modal-proprietary-note" class="project-context" hidden></span>
+
+      <button type="button" class="btn btn-secondary" data-modal-close data-i18n="modal_close">Fechar</button>
+    </div>
+  </dialog>
+
+  <script src="assets/js/app.js" defer></script>
+</body>
 </html>
