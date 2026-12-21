@@ -2,7 +2,7 @@
   "use strict";
 
   const EMAIL = "wesleyalvessilva@outlook.com.br";
-  const THEME_KEY = "bitners-datasheet-theme";
+  const THEME_KEY = "bitners-editorial-theme";
   const BASE_PATH = document.documentElement.dataset.base || ".";
   const DEFAULT_LANG = document.documentElement.dataset.defaultLang === "en" ? "en" : "pt";
 
@@ -13,454 +13,669 @@
 
   const I18N = {
     pt: {
-      meta_title: "DOC // WESLEY SILVA — Engenheiro Back-End (.NET, Python, SQL Tuning)",
+      meta_title: "Wesley Silva — Desenvolvedor Back-End C# / .NET",
       meta_desc:
-        "Datasheet profissional de Wesley Silva (BitNers), Engenheiro Back-End com 7+ anos em TI e Engenharia de Software. C# (.NET Core), Python, SQL Tuning, RabbitMQ e Hardware/Engenharia Reversa.",
-      skip_content: "Pular para o conteúdo",
+        "Portfólio de Wesley Silva (BitNers), Desenvolvedor Back-End C# / .NET Pleno no Rio de Janeiro. ASP.NET Core, SOLID, Logging, Métricas e Traces (OpenTelemetry), RabbitMQ e SQL Server.",
+      skip_content: "Pular para o conteúdo principal",
 
-      nav_exp: "Trajetória",
+      nav_exp: "Experiência",
+      nav_arch: "Arquitetura",
       nav_proj: "Projetos",
-      nav_stack: "Stack",
       nav_contact: "Contato",
-      btn_theme_paper: "DARK",
-      btn_theme_dark: "PAPER",
-      aria_theme_toggle: "Alternar modo papel técnico e grafite escuro",
-      aria_menu_toggle: "Abrir menu",
-      btn_menu: "MENU",
+      aria_theme_toggle: "Alternar tema claro e escuro",
+      aria_menu_toggle: "Abrir menu de navegação",
 
-      hero_kicker: "SEC 00 // ENGENHARIA BACK-END · RIO DE JANEIRO, BR",
-      hero_title: "Engenharia Back-End, integrações críticas e performance de dados em produção.",
-      hero_summary:
-        "Mais de 7 anos em TI e Engenharia de Software projetando e sustentando APIs em C# (.NET Core), mensageria assíncrona com RabbitMQ, automações operacionais em Python e otimização de consultas em SQL Server e PostgreSQL.",
-      hero_cta_proj: "Ver Índice de Projetos [↓]",
-      hero_cta_cv: "Baixar CV [PDF]",
+      hero_role: "Desenvolvedor Back-End C# / .NET Pleno · Rio de Janeiro, RJ",
+      hero_title:
+        "Desenvolvimento de APIs, mensageria e integrações em C# e .NET para sistemas em produção.",
+      hero_intro_html:
+        "Atuo como <strong>Desenvolvedor Back-End Pleno</strong> construindo e sustentando aplicações em <strong>C# (.NET Core e .NET Framework)</strong> com foco em <strong>SOLID</strong>, observabilidade (<strong>Logging, Métricas e Traces</strong>), filas assíncronas com <strong>RabbitMQ</strong> e performance em <strong>SQL Server, PostgreSQL e MongoDB</strong>.",
+      hero_cta_proj: "Ver Projetos",
+      hero_cta_cv: "Baixar Currículo (PDF)",
 
-      spec_k_role: "Especialidade",
-      spec_v_role: "Back-End .NET, Mensageria & Tuning SQL",
-      spec_k_stack: "Stack Primária",
-      spec_v_stack: "C# (.NET Core) · Python · SQL Server · RabbitMQ",
-      spec_k_exp: "Experiência",
-      spec_v_exp: "7+ Anos (Jun 2019 — Atual)",
-      spec_k_now: "Operação Atual",
-      spec_v_now: "Fadami — Software & Innovation",
-      spec_k_edu: "Formação",
-      spec_v_edu: "B.Sc. Ciência da Computação (UNIAN)",
-      spec_k_lang: "Idiomas",
-      spec_v_lang: "PT-BR (Nativo) · EN (B2/C1 Técnico)",
+      hl1_k: "C# & ASP.NET Core",
+      hl1_v: "Web APIs, Workers & DI",
+      hl2_k: "SOLID & Clean Code",
+      hl2_v: "Desacoplamento & xUnit",
+      hl3_k: "Logging, Metrics & Traces",
+      hl3_v: "Serilog, ILogger & OTel",
+      hl4_k: "RabbitMQ & EF Core",
+      hl4_v: "SQL Tuning & MongoDB",
 
-      sec1_title: "Experiência Profissional",
-      sec1_meta: "REGISTRO CRONOLÓGICO // 2019 — 2026",
+      exp_label: "01 · Experiência",
+      exp_title: "Trajetória Profissional",
+      exp_desc:
+        "Evolução prática desde a operação de ambientes de produção no IBGE até o desenvolvimento Back-End em C# (.NET) e integrações de sistemas corporativos.",
 
-      exp1_code: "01.1 // MAR 2023 — ATUAL",
-      exp1_company: "Fadami — Software & Innovation",
-      exp1_role: "Analista de Desenvolvimento de Sistemas (Back-End .NET)",
-      exp1_loc: "RIO DE JANEIRO, RJ · PRODUÇÃO ATIVA",
+      exp1_period: "Mar 2023 — Atual",
+      exp1_tag: "Atual",
+      exp1_role: "Analista de Desenvolvimento de Sistemas (Back-End C# / .NET)",
+      exp1_company: "Fadami — Software & Innovation · Rio de Janeiro, RJ",
       exp1_b1:
-        "<strong>Sistemas para concessionárias de rodovias:</strong> desenvolvimento e manutenção evolutiva de aplicações web e APIs em C# (.NET Core) voltadas à gestão operacional.",
+        "<strong>Aplicações web e APIs em C# (.NET Core):</strong> desenvolvimento e manutenção evolutiva de sistemas voltados à gestão operacional de concessionárias de rodovias.",
       exp1_b2:
-        "<strong>Integrações regulatórias e de arrecadação:</strong> sustentação e arquitetura de integrações com operadoras de arrecadação e agências reguladoras (ANTT e AGERBA).",
+        "<strong>Integrações com operadoras e agências reguladoras:</strong> implementação e sustentação de comunicação com serviços de arrecadação e órgãos reguladores (ANTT e AGERBA).",
       exp1_b3:
-        "<strong>Mensageria, dados híbridos e infraestrutura:</strong> implementação de filas em RabbitMQ, persistência em MongoDB e bancos relacionais, além de operação de serviços em Linux (systemd) e Windows Server.",
+        "<strong>Mensageria, bancos de dados e operação:</strong> evolução de filas em RabbitMQ, suporte a bancos relacionais e MongoDB e monitoramento de serviços em Linux (systemd) e Windows Server.",
 
-      exp2_code: "01.2 // JUN 2021 — DEZ 2022",
-      exp2_company: "MyCloud Software",
-      exp2_role: "Analista de Desenvolvimento de Sistemas",
-      exp2_loc: "RIO DE JANEIRO, RJ",
+      exp2_period: "Jun 2021 — Dez 2022",
+      exp2_role: "Analista de Desenvolvimento de Sistemas (C# / SQL Server)",
+      exp2_company: "MyCloud Software · Rio de Janeiro, RJ",
       exp2_b1:
-        "<strong>Sistemas corporativos e ERP:</strong> desenvolvimento e manutenção de aplicações em C# (.NET Framework) integradas a fluxos de ERP, BackOffice e SAP.",
+        "<strong>Sistemas corporativos em C# (.NET Framework):</strong> desenvolvimento, manutenção e suporte a aplicações integradas a rotinas de ERP, BackOffice e SAP.",
       exp2_b2:
-        "<strong>Otimização em SQL Server:</strong> diagnóstico de planos de execução, tuning de consultas críticas e melhorias estruturais em Microsoft SQL Server.",
+        "<strong>Performance em Microsoft SQL Server:</strong> modelagem, melhorias estruturais e otimização de consultas com análise de Execution Plans.",
       exp2_b3:
-        "<strong>Mobile corporativo e servidores:</strong> manutenção de aplicativos em Flutter, Java para Android e WebView, além de administração de infraestrutura Windows/redes.",
+        "<strong>Aplicativos corporativos:</strong> manutenção e evolução de módulos mobile em Flutter, Java para Android e WebView.",
 
-      exp3_code: "01.3 // JUN 2019 — JUN 2021",
-      exp3_company: "IBGE — Instituto Brasileiro de Geografia e Estatística",
+      exp3_period: "Jun 2019 — Jun 2021",
       exp3_role: "Estagiário — Gerência de TI em Produção",
-      exp3_loc: "RIO DE JANEIRO, RJ",
+      exp3_company: "IBGE — Instituto Brasileiro de Geografia e Estatística · Rio de Janeiro, RJ",
       exp3_b1:
-        "<strong>Operação de pesquisas nacionais:</strong> monitoramento e suporte em ambientes de produção críticos para pesquisas de escala nacional (Censo Demográfico e PNADC).",
+        "<strong>Ambientes de produção em escala nacional:</strong> monitoramento de servidores e apoio operacional em sistemas ligados ao Censo Demográfico e à PNADC.",
       exp3_b2:
-        "<strong>Automação operacional:</strong> desenvolvimento de scripts e rotinas automatizadas em Python, PowerShell e Shell Script para reduzir tarefas manuais de deploy e suporte.",
+        "<strong>Automação de rotinas:</strong> criação de scripts em Python, PowerShell e Shell Script para automatizar deploys e tarefas recorrentes das equipes.",
       exp3_b3:
-        "<strong>Banco de dados e documentação:</strong> prática operacional em PostgreSQL, criação de manuais técnicos e portais corporativos internos.",
+        "<strong>PostgreSQL e documentação técnica:</strong> prática em bancos de dados PostgreSQL, elaboração de manuais técnicos e portais internos.",
 
-      sec2_title: "Índice Técnico de Projetos",
-      filter_all: "Todos [04]",
-      filter_backend: "Back-End",
-      filter_data: "Dados & SQL",
-      filter_hardware: "Hardware",
+      arch_label: "02 · Engenharia & Arquitetura .NET na Prática",
+      arch_title: "Boas práticas em C#, Observabilidade e fluxo real em produção",
+      arch_desc:
+        "Mais do que fazer o endpoint responder 200 OK: os pilares que aplico no código C# e um simulador vivo de requisição passando por API, RabbitMQ, Worker, Banco e OpenTelemetry.",
 
-      th_id: "ID",
-      th_proj: "Projeto / Sistema",
-      th_dom: "Domínio",
-      th_stack: "Stack Principal",
-      th_ref: "Ref",
-      th_state: "Abrir",
+      pil1_title: "SOLID, DI & Código Testável",
+      pil1_desc:
+        "Controllers enxutos, regras isoladas em serviços/casos de uso via interfaces (DIP/SRP), atenção aos ciclos de vida da DI (Scoped/Singleton) e cobertura de regras críticas com xUnit.",
+      pil2_title: "Observabilidade: Logs, Métricas & Traces",
+      pil2_desc:
+        "Logging estruturado com ILogger<T> e Serilog (sem interpolação custosa), propagação de TraceId/CorrelationId da API ao Worker via OpenTelemetry (ActivitySource) e métricas de latência/volume.",
+      pil3_title: "Mensageria & Resiliência",
+      pil3_desc:
+        "Desacoplamento com RabbitMQ, BackgroundService em .NET, retentativas exponenciais com Polly, idempotência no consumo e tratamento explícito de falhas com Dead-Letter Queue.",
+      pil4_title: "EF Core & Performance SQL",
+      pil4_desc:
+        "Leituras sem overhead usando AsNoTracking() e projeções Select enxutas, consultas SARGables validadas com Execution Plans no SQL Server e auditoria de payloads no MongoDB.",
 
-      lbl_prob: "01 // Problema",
-      lbl_dec: "02 // Decisão Técnica",
-      lbl_res: "03 // Resultado",
-      link_github: "Repositório GitHub ↗",
-      link_github_all: "Explorar GitHub ↗",
-      note_prop: "SISTEMA CORPORATIVO EM PRODUÇÃO (CÓDIGO PROPRIETÁRIO)",
+      sim_badge: "TOUR INTERATIVO · CENÁRIO REAL",
+      sim_heading: "Como uma requisição crítica percorre uma arquitetura .NET em produção",
+      sim_invite:
+        "Acompanhe no seu ritmo como um evento de pedágio passa pela API, fila RabbitMQ, Worker .NET, bancos de dados e OpenTelemetry — com resumo de valor para negócio e o código C# real de cada etapa.",
+      btn_sim_idle: "▶ Iniciar Tour Guiado",
+      btn_sim_pause: "⏸ Pausar Tour",
+      btn_sim_resume: "▶ Continuar Tour",
+      btn_sim_replay: "↻ Simular Novamente",
+      btn_step_prev: "← Anterior",
+      btn_step_next: "Próxima →",
+      aria_step_prev: "Ir para etapa anterior",
+      aria_step_next: "Ir para próxima etapa",
+      lbl_impact: "Valor na prática:",
+      step_word: "Etapa",
+      of_word: "de",
+      btn_copy_code: "Copiar",
+      btn_code_copied: "Copiado!",
 
-      p1_name: "Integração Regulatória & Mensageria Rodoviária",
-      p1_dom: "Back-End & Filas",
-      p1_stack: "C# .NET Core · RabbitMQ · MongoDB",
-      p1_ref: "2023—ATUAL",
+      arch_n1_sub: "SOLID · DI · JWT",
+      arch_n2_sub: "AMQP + TraceId",
+      arch_n3_sub: "Polly · Escopo DI",
+      arch_n4_sub: "EF Core + Mongo",
+      arch_n5_sub: "Logs · Metrics · Traces",
+      trace_bar_title: "Console de Telemetria (.NET · Serilog + OpenTelemetry)",
+      trace_status_idle: "Pronto para simular",
+      trace_status_running: "Tour em andamento",
+      trace_status_paused: "Tour pausado",
+      trace_status_done: "Fluxo concluído (5/5)",
+      trace_waiting: "Clique em \"▶ Iniciar Tour Guiado\" para ver o fluxo em ritmo confortável de leitura, ou navegue com \"← Anterior / Próxima →\".",
+      trace_done_summary: "✓ Requisição concluída ponta a ponta (5/5 etapas) — clique em qualquer log acima ou use \"← Anterior / Próxima →\" para revisar o código C# com calma.",
+
+      proj_label: "03 · Projetos & Estudos de Caso",
+      proj_title: "Trabalhos em Destaque",
+      proj_desc:
+        "Seleção 100% focada em desenvolvimento Back-End, APIs .NET, banco de dados e fundamentos de Ciência da Computação.",
+      lbl_problem: "Problema",
+      lbl_solution: "Solução Técnica",
+      lbl_outcome: "Resultado",
+      link_github: "Ver código no GitHub ↗",
+      link_portal: "Abrir portal ↗",
+      note_proprietary: "Projeto corporativo em produção (código-fonte proprietário)",
+
+      p1_title: "Integração Regulatória & Mensageria em .NET Core",
+      p1_summary: "Pipeline assíncrono em C# (.NET Core), RabbitMQ e persistência híbrida para concessionárias de rodovias.",
+      p1_kind: "Produção · Fadami",
       p1_prob:
-        "Concessionárias de rodovias precisam transmitir eventos operacionais e transações de arrecadação para operadoras e agências reguladoras (ANTT, AGERBA). Fluxos síncronos sofrem bloqueio e risco de perda de rastreabilidade quando serviços externos oscilam.",
-      p1_dec:
-        "Desacoplamento assíncrono via filas RabbitMQ, serviços C# (.NET Core) executados como daemons systemd em Linux e persistência híbrida unindo banco relacional (consistência transacional) e MongoDB (payloads e histórico de auditoria).",
+        "Concessionárias precisam sincronizar eventos operacionais e dados de arrecadação com operadoras externas e agências reguladoras (ANTT, AGERBA) sem travar a aplicação quando um serviço externo oscila.",
+      p1_sol:
+        "Desacoplamento do envio via filas RabbitMQ, serviços C# (.NET Core) rodando em servidores Linux (systemd) e armazenamento combinando banco SQL relacional com MongoDB para histórico dos payloads.",
       p1_res:
-        "Pipeline resiliente a indisponibilidades temporárias de terceiros, reprocessamento controlado, auditoria ponta a ponta dos envios regulatórios e operação estável monitorada.",
-      p1_flow: "[ARRECADAÇÃO] ──► [API .NET CORE] ──► [RABBITMQ] ──► [WORKERS SYSTEMD] ──► [ANTT/AGERBA + SQL/MONGO]",
+        "Integrações mais resilientes a falhas de terceiros, reprocessamento controlado e rastreabilidade completa dos envios em produção.",
 
-      p2_name: "NotesAPI — Identidade OpenID Connect & REST API",
-      p2_dom: "Back-End & Auth",
-      p2_stack: "ASP.NET Core 7 · OpenIddict · SQL Server",
-      p2_ref: "OPEN SOURCE",
+      p2_title: "NotesAPI — Autenticação OpenID Connect & Web API em .NET 7",
+      p2_summary: "API REST multiusuário com servidor de identidade OpenIddict, JWT e Entity Framework Core.",
+      p2_kind: "Open Source · C#",
       p2_prob:
-        "Construir uma Web API multiusuário com autenticação e autorização baseadas em padrões abertos de mercado (OAuth 2.0 / OpenID Connect), evitando controle improvisado de sessão.",
-      p2_dec:
-        "Separação arquitetural entre servidor de identidade (OpenIddict) e API de recursos em .NET 7, validação stateless via JWT, persistência com Entity Framework Core em SQL Server e coleção de testes versionada.",
+        "Criar uma Web API de usuários e notas adotando padrões consolidados de autenticação e autorização (OAuth 2.0 / OpenID Connect) sem depender de controle de sessão improvisado.",
+      p2_sol:
+        "Separação da solução em projeto de Identity (OpenIddict) e API de recursos em ASP.NET Core 7, validação stateless de tokens JWT e acesso a dados via Entity Framework Core em SQL Server.",
       p2_res:
-        "Arquitetura modular pronta para múltiplos clientes autenticados, isolamento de dados por usuário e fluxos padronizados de emissão e validação de tokens.",
-      p2_flow: "[CLIENTE] ──► [IDENTITY OPENIDDICT] ──► [JWT OIDC] ──► [ASP.NET CORE 7 API] ──► [EF CORE / SQL SERVER]",
+        "Arquitetura limpa e reutilizável para APIs .NET autenticadas, com isolamento seguro por usuário e coleção de testes versionada.",
 
-      p3_name: "Tuning de Consultas SQL Server & Automação em Python",
-      p3_dom: "Dados & Operação",
-      p3_stack: "SQL Server · Execution Plans · Python",
-      p3_ref: "ERP & OPS",
+      p3_title: "Tuning de Consultas SQL Server & Automação em Python",
+      p3_summary: "Otimização de queries de ERP com Execution Plans e automação de rotinas operacionais.",
+      p3_kind: "Dados & Operação",
       p3_prob:
-        "Consultas críticas de relatórios ERP degradavam sob carga em produção por predicados não otimizados, enquanto deploys e verificações de servidores dependiam de execução manual repetitiva.",
-      p3_dec:
-        "Diagnóstico sistemático via Execution Plans no SQL Server (refatoração SARGable e criação de índices cobertos) aliado a scripts em Python, PowerShell, Shell Script e containers Docker.",
+        "Consultas pesadas de relatórios ERP apresentavam lentidão em produção, enquanto verificações de ambiente e deploys dependiam de procedimentos manuais repetitivos.",
+      p3_sol:
+        "Análise de Execution Plans no SQL Server para refatorar joins e revisar índices críticos, aliada a scripts de automação em Python, PowerShell, Shell Script e containers Docker.",
       p3_res:
-        "Redução expressiva de leituras lógicas e contenção em banco, padronização de deploys e menor incidência de erro humano nas rotinas de produção (veja o simulador técnico abaixo).",
-      p3_flow: "[QUERY ERP LENTA] ──► [EXECUTION PLAN + ÍNDICE INCLUDE] ──► [INDEX SEEK] // [PYTHON + POWERSHELL OPS]",
+        "Redução de contenção nas consultas mais acessadas e rotinas de suporte/deploy mais rápidas e padronizadas.",
 
-      p4_name: "Engenharia Reversa de Protocolo Bluetooth em Multímetro",
-      p4_dom: "Hardware & C++",
-      p4_stack: "C/C++ · Arduino · BLE Serial · OLED I2C",
-      p4_ref: "PROTÓTIPO",
+      p4_title: "Ciência da Computação de A a Z (CS From Scratch)",
+      p4_summary: "Portal público e repositório didático com notas estruturadas de fundamentos de computação.",
+      p4_kind: "Open Source · Notas",
       p4_prob:
-        "Multímetros digitais Bluetooth operam com protocolos proprietários sem documentação aberta, restringindo a telemetria remota ao aplicativo fechado do fabricante.",
-      p4_dec:
-        "Captura e engenharia reversa dos pacotes binários Bluetooth/seriais do instrumento, decodificação bit a bit de escala, polaridade e unidade em C/C++ (Arduino) e renderização em tempo real em visor OLED I2C.",
+        "Consolidar em um único espaço aberto e fácil de consultar conceitos base de Ciência da Computação que apoiam decisões sólidas no desenvolvimento de software.",
+      p4_sol:
+        "Organização contínua de conteúdos didáticos sobre fundamentos, estruturas de dados e redes publicados diretamente via GitHub Pages.",
       p4_res:
-        "Visor remoto independente funcional para bancada e campo (útil para eletricistas), comprovando capacidade de análise de baixo nível e decodificação de protocolos binários.",
-      p4_flow: "[MULTÍMETRO BLE] ──► [SNIFFING BINÁRIO] ──► [PARSER C/C++ ARDUINO] ──► [DISPLAY OLED 128x64 I2C]",
-      p4_fig_label: "FIG 04.1 // PROTÓTIPO EM BANCADA",
-      p4_fig_desc:
-        "Leitura decodificada em tempo real exibida em display OLED I2C conectado à protoboard via firmware C/C++ próprio.",
+        "Material vivo de consulta técnica que reforça clareza de comunicação e domínio da base teórica por trás do código.",
 
-      lab_title: "LAB 02.B // INSPEÇÃO INTERATIVA DE SQL EXECUTION PLAN",
-      lab_btn_before: "[01] ANTES: TABLE SCAN · 1.420 ms",
-      lab_btn_after: "[02] DEPOIS: INDEX SEEK · 8 ms",
-      lab_code_label: "CONSULTA T-SQL & ESTRATÉGIA DE ÍNDICE",
-      lab_m1_label: "TEMPO DECORRIDO",
-      lab_m2_label: "LOGICAL READS",
-      lab_m3_label: "SUBTREE COST",
-      lab_ops_label: "ÁRVORE DE OPERADORES DO EXECUTION PLAN",
+      proj_more_prefix: "Outros repositórios e estudos em C#, Docker e Node.js disponíveis no",
+      proj_more_link: "GitHub (@BitNers) ↗",
 
-      sec3_title: "Matriz de Stack Técnica",
-      sec3_meta: "ORGANIZADA POR CAMADA OPERACIONAL",
-      st1_title: "Back-End & Arquitetura",
-      st2_title: "Dados, Tuning & Mensageria",
-      st3_title: "Infraestrutura & Operação",
-      st4_title: "Hardware & Complementar",
+      stack_label: "04 · Stack & Sobre",
+      stack_title: "Tecnologias & Práticas do Dia a Dia",
+      stack_desc: "Ecossistema que utilizo em produção para desenvolver, observar, otimizar e manter aplicações Back-End.",
+      st_l1: "Ecossistema C# & .NET",
+      st_l2: "Boas Práticas & Observabilidade",
+      st_l3: "Bancos de Dados & Mensageria",
+      st_l4: "Infraestrutura & Ferramentas",
 
-      about_kicker: "NOTA DE ENGENHARIA // PERFIL",
-      about_p1:
-        "<strong>Wesley Silva</strong> atua com desenvolvimento Back-End no Rio de Janeiro e é Bacharel em <strong>Ciência da Computação</strong> pela UNIAN (2018–2021). Sua base foi formada diretamente na Gerência de TI em Produção do IBGE, evoluindo para sistemas corporativos ERP e arquitetura de integrações críticas em .NET.",
+      about_title: "Sobre mim",
+      about_p1_html:
+        "Sou <strong>Wesley Silva</strong>, moro no Rio de Janeiro e sou Bacharel em <strong>Ciência da Computação</strong> pela UNIAN (2018–2021). Comecei minha trajetória na Gerência de TI em Produção do IBGE, onde aprendi na prática a importância de sistemas estáveis, monitoramento e automação antes de mergulhar no desenvolvimento Back-End com C# e .NET.",
       about_p2:
-        "A abordagem técnica prioriza previsibilidade em produção: código desacoplado, análise objetiva de planos de execução em banco de dados, automação de tarefas operacionais e diagnóstico de baixo nível quando necessário.",
+        "No dia a dia, valorizo código legível orientado a SOLID, observabilidade desde o início, consultas SQL rápidas e comunicação clara com o time. Nas horas vagas, também gosto de explorar eletrônica e microcontroladores por curiosidade técnica.",
+      about_edu: "B.Sc. Ciência da Computação · UNIAN (2018–2021)",
+      about_lang: "Português (Nativo) · Inglês (B2 / C1 Leitura Técnica)",
 
-      notes_kicker: "REF // DOCUMENTAÇÃO ABERTA",
-      notes_title: "Ciência da Computação de A a Z",
-      notes_desc:
-        "Repositório público e portal técnico compilando fundamentos de Ciência da Computação — estruturas de dados, redes e conceitos base organizados de forma direta.",
-      notes_cta_site: "Abrir Portal ↗",
-      notes_cta_repo: "Código-Fonte ↗",
+      contact_label: "05 · Contato",
+      contact_title: "Vamos conversar?",
+      contact_desc:
+        "Aberto a oportunidades como Desenvolvedor Back-End C# / .NET Pleno e conversas técnicas. Copie meu e-mail com um clique ou chame no LinkedIn.",
+      btn_copy: "Copiar e-mail",
+      btn_copied: "Copiado!",
+      btn_mailto: "Abrir e-mail ↗",
+      copy_live: "Endereço de e-mail copiado para a área de transferência.",
+      contact_cv_title: "Currículo (PDF)",
+      contact_cv_sub: "cv-wesley-2024.pdf",
 
-      contact_kicker: "SEC 04 // CONTATO DIRETO",
-      contact_heading: "Canal direto para engenharia, arquitetura ou posições Back-End Sênior.",
-      contact_sub:
-        "Sem formulários com campo de telefone ou serviços externos instáveis. Copie o endereço abaixo com um clique ou utilize os links diretos.",
-      btn_copy: "COPIAR E-MAIL",
-      btn_copied: "COPIADO [OK]",
-      btn_mailto: "MAILTO ↗",
-      copy_live: "Endereço de e-mail copiado.",
-      link_cv_label: "03 // CURRÍCULO PDF (PT)",
-      link_cv_file: "cv-wesley-2024.pdf",
-
-      footer_left: "DOC // WESLEY.SILVA.PORTFOLIO · REV 2026",
-      footer_right: "HTML/CSS/JS ESTÁTICO · ZERO DEPENDÊNCIAS EXTERNAS · RIO DE JANEIRO, BR",
+      footer_left: "© 2026 Wesley Silva · Rio de Janeiro, Brasil",
+      footer_right: "Desenvolvedor Back-End C# / .NET",
     },
     en: {
-      meta_title: "DOC // WESLEY SILVA — Back-End Engineer (.NET, Python, SQL Tuning)",
+      meta_title: "Wesley Silva — C# / .NET Back-End Developer",
       meta_desc:
-        "Technical datasheet portfolio of Wesley Silva (BitNers), Back-End Software Engineer with 7+ years across Software Engineering & Production IT. C# (.NET Core), Python, SQL Tuning, RabbitMQ & Hardware Reverse Engineering.",
-      skip_content: "Skip to content",
+        "Portfolio of Wesley Silva (BitNers), Mid-Level C# / .NET Back-End Developer in Rio de Janeiro. ASP.NET Core, SOLID, Logging, Metrics & Traces (OpenTelemetry), RabbitMQ, and SQL Server.",
+      skip_content: "Skip to main content",
 
       nav_exp: "Experience",
+      nav_arch: "Architecture",
       nav_proj: "Projects",
-      nav_stack: "Stack",
       nav_contact: "Contact",
-      btn_theme_paper: "DARK",
-      btn_theme_dark: "PAPER",
-      aria_theme_toggle: "Toggle technical paper and dark graphite theme",
-      aria_menu_toggle: "Open menu",
-      btn_menu: "MENU",
+      aria_theme_toggle: "Toggle light and dark theme",
+      aria_menu_toggle: "Open navigation menu",
 
-      hero_kicker: "SEC 00 // BACK-END SOFTWARE ENGINEERING · RIO DE JANEIRO, BR",
-      hero_title: "Back-End engineering, critical integrations, and production data performance.",
-      hero_summary:
-        "7+ years across Software Engineering and Production IT designing and operating C# (.NET Core) APIs, asynchronous RabbitMQ messaging, Python operational automation, and SQL Server / PostgreSQL query optimization.",
-      hero_cta_proj: "View Project Index [↓]",
-      hero_cta_cv: "Download CV [PDF]",
+      hero_role: "Mid-Level C# / .NET Back-End Developer · Rio de Janeiro, Brazil",
+      hero_title:
+        "Building APIs, messaging pipelines, and integrations in C# and .NET for production systems.",
+      hero_intro_html:
+        "I work as a <strong>Mid-Level Back-End Developer</strong> building and maintaining applications in <strong>C# (.NET Core and .NET Framework)</strong> focused on <strong>SOLID</strong> principles, observability (<strong>Logging, Metrics &amp; Traces</strong>), asynchronous <strong>RabbitMQ</strong> queues, and performance in <strong>SQL Server, PostgreSQL, and MongoDB</strong>.",
+      hero_cta_proj: "View Projects",
+      hero_cta_cv: "Download Resume (PDF)",
 
-      spec_k_role: "Specialty",
-      spec_v_role: ".NET Back-End, Messaging & SQL Tuning",
-      spec_k_stack: "Primary Stack",
-      spec_v_stack: "C# (.NET Core) · Python · SQL Server · RabbitMQ",
-      spec_k_exp: "Experience",
-      spec_v_exp: "7+ Years (Jun 2019 — Present)",
-      spec_k_now: "Current Role",
-      spec_v_now: "Fadami — Software & Innovation",
-      spec_k_edu: "Education",
-      spec_v_edu: "B.Sc. Computer Science (UNIAN)",
-      spec_k_lang: "Languages",
-      spec_v_lang: "PT-BR (Native) · EN (B2/C1 Working)",
+      hl1_k: "C# & ASP.NET Core",
+      hl1_v: "Web APIs, Workers & DI",
+      hl2_k: "SOLID & Clean Code",
+      hl2_v: "Decoupling & xUnit",
+      hl3_k: "Logging, Metrics & Traces",
+      hl3_v: "Serilog, ILogger & OTel",
+      hl4_k: "RabbitMQ & EF Core",
+      hl4_v: "SQL Tuning & MongoDB",
 
-      sec1_title: "Professional Experience",
-      sec1_meta: "CHRONOLOGICAL LEDGER // 2019 — 2026",
+      exp_label: "01 · Experience",
+      exp_title: "Professional Experience",
+      exp_desc:
+        "Hands-on progression from production IT operations at IBGE to Back-End C# (.NET) software development and enterprise integrations.",
 
-      exp1_code: "01.1 // MAR 2023 — PRESENT",
-      exp1_company: "Fadami — Software & Innovation",
-      exp1_role: "Systems Development Analyst (Back-End .NET)",
-      exp1_loc: "RIO DE JANEIRO, RJ · ACTIVE PRODUCTION",
+      exp1_period: "Mar 2023 — Present",
+      exp1_tag: "Current",
+      exp1_role: "Systems Development Analyst (Back-End C# / .NET)",
+      exp1_company: "Fadami — Software & Innovation · Rio de Janeiro, RJ",
       exp1_b1:
-        "<strong>Highway concessionaire systems:</strong> designing and maintaining C# (.NET Core) web applications and APIs supporting operational management.",
+        "<strong>C# (.NET Core) web apps &amp; APIs:</strong> building and evolving back-end systems supporting operational management for highway concessionaires.",
       exp1_b2:
-        "<strong>Regulatory and toll-collection integrations:</strong> architecting and operating integrations with toll-collection operators and regulatory agencies (ANTT and AGERBA).",
+        "<strong>Operator &amp; regulatory integrations:</strong> implementing and maintaining integrations with toll-collection service operators and regulatory agencies (ANTT and AGERBA).",
       exp1_b3:
-        "<strong>Messaging, hybrid data &amp; infrastructure:</strong> implementing RabbitMQ queues, MongoDB and relational SQL persistence, and managing Linux (systemd) and Windows Server services.",
+        "<strong>Messaging, databases &amp; operations:</strong> improving RabbitMQ queues, supporting relational databases and MongoDB, and monitoring services on Linux (systemd) and Windows Server.",
 
-      exp2_code: "01.2 // JUN 2021 — DEC 2022",
-      exp2_company: "MyCloud Software",
-      exp2_role: "Systems Development Analyst",
-      exp2_loc: "RIO DE JANEIRO, RJ",
+      exp2_period: "Jun 2021 — Dec 2022",
+      exp2_role: "Systems Development Analyst (C# / SQL Server)",
+      exp2_company: "MyCloud Software · Rio de Janeiro, RJ",
       exp2_b1:
-        "<strong>Enterprise systems &amp; ERP:</strong> developing and maintaining C# (.NET Framework) applications integrated with ERP, BackOffice, and SAP workflows.",
+        "<strong>Enterprise C# (.NET Framework) systems:</strong> developing, maintaining, and supporting applications integrated with ERP, BackOffice, and SAP workflows.",
       exp2_b2:
-        "<strong>SQL Server optimization:</strong> execution plan diagnostics, critical query tuning, and schema improvements on Microsoft SQL Server.",
+        "<strong>Microsoft SQL Server performance:</strong> schema improvements and query optimization backed by Execution Plan analysis.",
       exp2_b3:
-        "<strong>Enterprise mobile &amp; servers:</strong> maintaining Flutter, Java Android, and WebView applications alongside Windows server and network infrastructure.",
+        "<strong>Enterprise mobile modules:</strong> maintaining and improving mobile applications built with Flutter, Java for Android, and WebView.",
 
-      exp3_code: "01.3 // JUN 2019 — JUN 2021",
-      exp3_company: "IBGE — Brazilian Institute of Geography and Statistics",
+      exp3_period: "Jun 2019 — Jun 2021",
       exp3_role: "Production IT Management Intern",
-      exp3_loc: "RIO DE JANEIRO, RJ",
+      exp3_company: "IBGE — Brazilian Institute of Geography and Statistics · Rio de Janeiro, RJ",
       exp3_b1:
-        "<strong>National survey operations:</strong> monitoring and supporting high-visibility production servers powering Brazil's Census and PNADC surveys.",
+        "<strong>National-scale production environments:</strong> monitoring servers and supporting systems powering Brazil's Census and PNADC surveys.",
       exp3_b2:
-        "<strong>Operational automation:</strong> built automated deployment and support scripts in Python, PowerShell, and Shell Script to eliminate manual toil.",
+        "<strong>Operational automation:</strong> created Python, PowerShell, and Shell Script utilities to automate deployments and routine team tasks.",
       exp3_b3:
-        "<strong>Databases &amp; documentation:</strong> hands-on PostgreSQL operations, technical runbooks, and internal corporate portals.",
+        "<strong>PostgreSQL &amp; technical documentation:</strong> hands-on work with PostgreSQL databases, technical manuals, and internal portals.",
 
-      sec2_title: "Technical Project Index",
-      filter_all: "All [04]",
-      filter_backend: "Back-End",
-      filter_data: "Data & SQL",
-      filter_hardware: "Hardware",
+      arch_label: "02 · .NET Engineering & Architecture in Practice",
+      arch_title: "C# best practices, Observability, and real production flow",
+      arch_desc:
+        "More than returning 200 OK: the engineering pillars I apply in C# paired with an interactive request simulator flowing through API, RabbitMQ, Worker, Database, and OpenTelemetry.",
 
-      th_id: "ID",
-      th_proj: "Project / System",
-      th_dom: "Domain",
-      th_stack: "Primary Stack",
-      th_ref: "Ref",
-      th_state: "Toggle",
+      pil1_title: "SOLID, DI & Testable Code",
+      pil1_desc:
+        "Thin controllers, business rules isolated behind focused interfaces (DIP/SRP), mindful DI lifetimes (Scoped/Singleton), and automated tests with xUnit.",
+      pil2_title: "Observability: Logs, Metrics & Traces",
+      pil2_desc:
+        "Structured logging via ILogger<T> and Serilog, TraceId/CorrelationId propagation from API to Worker via OpenTelemetry (ActivitySource), and latency/throughput counters.",
+      pil3_title: "Messaging & Resilience",
+      pil3_desc:
+        "Asynchronous decoupling with RabbitMQ, .NET BackgroundService workers, Polly exponential retries, idempotent consumers, and explicit Dead-Letter Queue handling.",
+      pil4_title: "EF Core & SQL Performance",
+      pil4_desc:
+        "Low-overhead reads with AsNoTracking() and lean Select projections, SARGable queries verified via SQL Server Execution Plans, and raw audit logs in MongoDB.",
 
-      lbl_prob: "01 // Problem",
-      lbl_dec: "02 // Technical Decision",
-      lbl_res: "03 // Outcome",
-      link_github: "GitHub Repository ↗",
-      link_github_all: "Explore GitHub ↗",
-      note_prop: "PRODUCTION ENTERPRISE SYSTEM (PROPRIETARY SOURCE)",
+      sim_badge: "INTERACTIVE TOUR · REAL SCENARIO",
+      sim_heading: "How a critical request flows through a production .NET architecture",
+      sim_invite:
+        "Follow at reading pace how a highway toll event moves through the API, RabbitMQ queue, .NET Worker, databases, and OpenTelemetry — with plain-language business value and real C# code at every step.",
+      btn_sim_idle: "▶ Start Guided Tour",
+      btn_sim_pause: "⏸ Pause Tour",
+      btn_sim_resume: "▶ Resume Tour",
+      btn_sim_replay: "↻ Replay Tour",
+      btn_step_prev: "← Prev",
+      btn_step_next: "Next →",
+      aria_step_prev: "Go to previous step",
+      aria_step_next: "Go to next step",
+      lbl_impact: "Why it matters:",
+      step_word: "Step",
+      of_word: "of",
+      btn_copy_code: "Copy",
+      btn_code_copied: "Copied!",
 
-      p1_name: "Regulatory Integration & Highway Messaging Pipeline",
-      p1_dom: "Back-End & Queues",
-      p1_stack: "C# .NET Core · RabbitMQ · MongoDB",
-      p1_ref: "2023—NOW",
+      arch_n1_sub: "SOLID · DI · JWT",
+      arch_n2_sub: "AMQP + TraceId",
+      arch_n3_sub: "Polly · DI Scope",
+      arch_n4_sub: "EF Core + Mongo",
+      arch_n5_sub: "Logs · Metrics · Traces",
+      trace_bar_title: "Telemetry Console (.NET · Serilog + OpenTelemetry)",
+      trace_status_idle: "Ready to simulate",
+      trace_status_running: "Tour running",
+      trace_status_paused: "Tour paused",
+      trace_status_done: "Flow completed (5/5)",
+      trace_waiting: "Click \"▶ Start Guided Tour\" to watch the flow at comfortable reading pace, or step through with \"← Prev / Next →\".",
+      trace_done_summary: "✓ End-to-end request completed (5/5 stages) — click any log line above or use \"← Prev / Next →\" to inspect the C# code at your own pace.",
+
+      proj_label: "03 · Projects & Case Studies",
+      proj_title: "Selected Work",
+      proj_desc:
+        "100% focused on Back-End software development, .NET APIs, databases, and Computer Science fundamentals.",
+      lbl_problem: "Problem",
+      lbl_solution: "Technical Solution",
+      lbl_outcome: "Outcome",
+      link_github: "View code on GitHub ↗",
+      link_portal: "Open portal ↗",
+      note_proprietary: "Production enterprise project (proprietary source code)",
+
+      p1_title: "Regulatory Integration & Messaging in .NET Core",
+      p1_summary: "Asynchronous C# (.NET Core), RabbitMQ, and hybrid storage pipeline for highway concessionaires.",
+      p1_kind: "Production · Fadami",
       p1_prob:
-        "Highway concessionaires must transmit operational events and toll-collection transactions to external operators and regulatory agencies (ANTT, AGERBA). Synchronous pipelines block and risk losing audit trails during external downtime.",
-      p1_dec:
-        "Asynchronous decoupling via RabbitMQ queues, C# (.NET Core) services running under Linux systemd daemons, and polyglot storage pairing relational SQL (transactional integrity) with MongoDB (payloads and audit history).",
+        "Highway concessionaires must synchronize operational events and toll-collection data with external operators and regulatory agencies (ANTT, AGERBA) without blocking the app during third-party outages.",
+      p1_sol:
+        "Decoupled delivery using RabbitMQ queues, C# (.NET Core) services managed on Linux (systemd), and hybrid persistence pairing relational SQL with MongoDB for payload audit trails.",
       p1_res:
-        "Resilient pipeline insulated from third-party outages, controlled retries, end-to-end regulatory traceability, and stable monitored production operations.",
-      p1_flow: "[OPERATORS] ──► [.NET CORE API] ──► [RABBITMQ] ──► [SYSTEMD WORKERS] ──► [ANTT/AGERBA + SQL/MONGO]",
+        "Integrations resilient to external downtime, controlled reprocessing, and full production traceability.",
 
-      p2_name: "NotesAPI — OpenID Connect Identity & REST API",
-      p2_dom: "Back-End & Auth",
-      p2_stack: "ASP.NET Core 7 · OpenIddict · SQL Server",
-      p2_ref: "OPEN SOURCE",
+      p2_title: "NotesAPI — OpenID Connect Identity & .NET 7 Web API",
+      p2_summary: "Multi-user REST API with an OpenIddict identity server, JWT validation, and Entity Framework Core.",
+      p2_kind: "Open Source · C#",
       p2_prob:
-        "Build a multi-user Web API secured by open industry standards (OAuth 2.0 / OpenID Connect), avoiding fragile ad-hoc session management.",
-      p2_dec:
-        "Separated Identity server (OpenIddict) from the .NET 7 resource API, enforced stateless JWT validation, implemented Entity Framework Core persistence on SQL Server, and versioned a request test suite.",
+        "Build a multi-user Notes Web API using industry-standard authentication and authorization (OAuth 2.0 / OpenID Connect) rather than ad-hoc session code.",
+      p2_sol:
+        "Separated the solution into an Identity server (OpenIddict) and a .NET 7 resource API with stateless JWT validation and Entity Framework Core on SQL Server.",
       p2_res:
-        "Modular architecture ready for authenticated clients, per-user data isolation, and standardized token issuance and validation flows.",
-      p2_flow: "[CLIENT] ──► [OPENIDDICT IDENTITY] ──► [JWT OIDC] ──► [ASP.NET CORE 7 API] ──► [EF CORE / SQL SERVER]",
+        "Clean, reusable architecture for OIDC-secured .NET APIs with per-user data isolation and a versioned request suite.",
 
-      p3_name: "SQL Server Query Tuning & Python Operational Automation",
-      p3_dom: "Data & Ops",
-      p3_stack: "SQL Server · Execution Plans · Python",
-      p3_ref: "ERP & OPS",
+      p3_title: "SQL Server Query Tuning & Python Automation",
+      p3_summary: "Optimizing ERP queries with Execution Plans and automating recurring operational tasks.",
+      p3_kind: "Data & Operations",
       p3_prob:
-        "Critical ERP reporting queries degraded under production workloads due to non-optimized predicates, while deployments and server checks relied on repetitive manual procedures.",
-      p3_dec:
-        "Systematic Execution Plan diagnostics in SQL Server (SARGable predicate refactoring and covering indexes) combined with Python, PowerShell, Shell Script, and Docker automation.",
+        "Heavy ERP reporting queries slowed down under production workloads while server checks and deployments depended on repetitive manual procedures.",
+      p3_sol:
+        "Analyzed SQL Server Execution Plans to refactor joins and critical indexes, combined with Python, PowerShell, Shell Script, and Docker automation.",
       p3_res:
-        "Sharp drop in logical reads and lock contention, repeatable deployment workflows, and reduced human error in production operations (see interactive lab below).",
-      p3_flow: "[SLOW ERP QUERY] ──► [EXECUTION PLAN + INCLUDE INDEX] ──► [INDEX SEEK] // [PYTHON + POWERSHELL OPS]",
+        "Lower database contention on critical routines and faster, more predictable support and deployment workflows.",
 
-      p4_name: "Bluetooth Protocol Reverse Engineering on Digital Multimeter",
-      p4_dom: "Hardware & C++",
-      p4_stack: "C/C++ · Arduino · BLE Serial · OLED I2C",
-      p4_ref: "PROTOTYPE",
+      p4_title: "Computer Science — From Zero to Hero (CS From Scratch)",
+      p4_summary: "Public portal and open repository compiling core Computer Science fundamentals.",
+      p4_kind: "Open Source · Notes",
       p4_prob:
-        "Commercial Bluetooth multimeters transmit over undocumented proprietary protocols, locking live measurement telemetry inside vendor mobile apps.",
-      p4_dec:
-        "Captured and reverse-engineered raw Bluetooth/serial binary packets, decoding scale, polarity, and unit bits in C/C++ (Arduino) and rendering live output on an I2C OLED display.",
+        "Consolidate foundational Computer Science topics into a clear, searchable open reference that supports everyday engineering decisions.",
+      p4_sol:
+        "Ongoing compilation of practical notes covering computer science basics, data structures, and networking published via GitHub Pages.",
       p4_res:
-        "Working standalone remote display prototype for bench and field work (useful for electricians), proving low-level debugging and binary protocol decoding skill.",
-      p4_flow: "[BLE MULTIMETER] ──► [BINARY SNIFFING] ──► [ARDUINO C/C++ PARSER] ──► [128x64 I2C OLED]",
-      p4_fig_label: "FIG 04.1 // BENCH PROTOTYPE",
-      p4_fig_desc:
-        "Live decoded measurement rendered on a 128x64 I2C OLED module on a breadboard running custom C/C++ parser firmware.",
+        "A living technical study resource highlighting clear communication and solid theoretical grounding.",
 
-      lab_title: "LAB 02.B // INTERACTIVE SQL EXECUTION PLAN INSPECTOR",
-      lab_btn_before: "[01] BEFORE: TABLE SCAN · 1,420 ms",
-      lab_btn_after: "[02] AFTER: INDEX SEEK · 8 ms",
-      lab_code_label: "T-SQL QUERY & INDEX STRATEGY",
-      lab_m1_label: "ELAPSED TIME",
-      lab_m2_label: "LOGICAL READS",
-      lab_m3_label: "SUBTREE COST",
-      lab_ops_label: "EXECUTION PLAN OPERATOR TREE",
+      proj_more_prefix: "More C#, Docker, and Node.js repositories and experiments on",
+      proj_more_link: "GitHub (@BitNers) ↗",
 
-      sec3_title: "Technical Stack Matrix",
-      sec3_meta: "GROUPED BY OPERATIONAL LAYER",
-      st1_title: "Back-End & Architecture",
-      st2_title: "Data, Tuning & Messaging",
-      st3_title: "Infrastructure & Operations",
-      st4_title: "Hardware & Complementary",
+      stack_label: "04 · Stack & About",
+      stack_title: "Everyday Stack & Practices",
+      stack_desc: "Ecosystem I rely on in production to build, observe, optimize, and maintain Back-End applications.",
+      st_l1: "C# & .NET Ecosystem",
+      st_l2: "Best Practices & Observability",
+      st_l3: "Databases & Messaging",
+      st_l4: "Infrastructure & Tools",
 
-      about_kicker: "ENGINEERING NOTE // PROFILE",
-      about_p1:
-        "<strong>Wesley Silva</strong> is a Back-End Software Engineer based in Rio de Janeiro with a B.Sc. in <strong>Computer Science</strong> from UNIAN (2018–2021). His foundation was built inside Production IT Management at IBGE before advancing into ERP systems and critical .NET integrations.",
+      about_title: "About me",
+      about_p1_html:
+        "I am <strong>Wesley Silva</strong>, based in Rio de Janeiro with a B.Sc. in <strong>Computer Science</strong> from UNIAN (2018–2021). I started in Production IT Management at IBGE, where I learned firsthand the value of stable systems, monitoring, and automation before focusing on Back-End development with C# and .NET.",
       about_p2:
-        "The engineering approach favors production predictability: decoupled services, evidence-based database execution plan tuning, practical operational automation, and low-level troubleshooting when required.",
+        "Day to day, I value SOLID readable code, observability from day one, fast SQL queries, and clear teamwork. In my spare time, I also enjoy tinkering with microcontrollers and electronics out of personal curiosity.",
+      about_edu: "B.Sc. Computer Science · UNIAN (2018–2021)",
+      about_lang: "Portuguese (Native) · English (B2 / C1 Technical Reading)",
 
-      notes_kicker: "REF // OPEN DOCUMENTATION",
-      notes_title: "Computer Science — From Zero to Hero",
-      notes_desc:
-        "Public repository and technical study portal compiling core Computer Science fundamentals — data structures, networking, and foundational concepts.",
-      notes_cta_site: "Open Portal ↗",
-      notes_cta_repo: "Source Repo ↗",
-
-      contact_kicker: "SEC 04 // DIRECT CONTACT",
-      contact_heading: "Direct channel for engineering, architecture, or Senior Back-End roles.",
-      contact_sub:
-        "No forms asking for phone numbers or fragile third-party endpoints. Copy the email address in one click or use the direct links.",
-      btn_copy: "COPY EMAIL",
-      btn_copied: "COPIED [OK]",
-      btn_mailto: "MAILTO ↗",
+      contact_label: "05 · Contact",
+      contact_title: "Let's talk?",
+      contact_desc:
+        "Open to Mid-Level C# / .NET Back-End Developer opportunities and technical conversations. Copy my email in one click or reach out on LinkedIn.",
+      btn_copy: "Copy email",
+      btn_copied: "Copied!",
+      btn_mailto: "Send email ↗",
       copy_live: "Email address copied to clipboard.",
-      link_cv_label: "03 // RESUME PDF (EN)",
-      link_cv_file: "cv-wesley-2023 - english.pdf",
+      contact_cv_title: "Resume (PDF)",
+      contact_cv_sub: "cv-wesley-2023 - english.pdf",
 
-      footer_left: "DOC // WESLEY.SILVA.PORTFOLIO · REV 2026",
-      footer_right: "STATIC HTML/CSS/JS · ZERO EXTERNAL RUNTIME DEPS · RIO DE JANEIRO, BR",
+      footer_left: "© 2026 Wesley Silva · Rio de Janeiro, Brazil",
+      footer_right: "C# / .NET Back-End Developer",
     },
   };
 
-  const SQL_PLANS = {
-    before: {
+  const ARCH_ORDER = ["api", "queue", "worker", "data", "obs"];
+
+  const NET_ARCH_NODES = {
+    api: {
+      file: "Controllers/EventosController.cs",
       pt: {
-        code: `-- Predicado nao-SARGable impede uso de indice + SELECT *\nSELECT *\nFROM dbo.TransacoesArrecadacao\nWHERE YEAR(dt_evento) = 2026\n  AND status_envio = 'PENDENTE'\nORDER BY dt_evento DESC;`,
-        note: "A função YEAR(dt_evento) na cláusula WHERE obriga o SQL Server a varrer todas as páginas da tabela (Table Scan) e ordenar 1,2M de registros em memória/tempdb.",
-        elapsed: "1.420 ms",
-        reads: "18.420",
-        cost: "14.820",
-        verdict: "DIAGNÓSTICO // GARGALO: TABLE SCAN (84%) + SORT EM MEMÓRIA — NON-SARGABLE",
-        isBad: true,
-        ops: [
-          { name: "Table Scan [dbo.TransacoesArrecadacao]", pct: 84, meta: "1.240.000 rows read · 18.420 pages (8KB)", bottleneck: true },
-          { name: "Sort (ORDER BY dt_evento DESC)", pct: 14, meta: "Memory grant spike · TempDB spill risk", bottleneck: false },
-          { name: "SELECT (Output Projection)", pct: 2, meta: "All columns transferred (SELECT *)", bottleneck: false },
-        ],
+        title: "01. ASP.NET Core API & SOLID — Entrada Limpa e Desacoplada",
+        impact: "Resposta imediata para quem consome a API (202 Accepted) sem travar a tela, com código modular fácil de testar e manter pela equipe.",
+        desc: "Controller enxuto seguindo SRP e inversão de dependência (DIP): valida o contrato HTTP, delega para a abstração IRegistrarEventoUseCase e responde 202 Accepted com CorrelationId.",
+        logSrc: "API",
+        logMsg: "POST /api/v1/eventos validado (SRP/DIP) -> 202 Accepted",
+        logMs: "3ms",
+        code: `// SOLID: Controller apenas orquestra HTTP e depende de abstracao (DIP)
+[Authorize]
+[HttpPost("api/v1/eventos")]
+public async Task<IActionResult> RegistrarAsync(
+    [FromBody] EventoRequest request,
+    [FromServices] IRegistrarEventoUseCase useCase,
+    CancellationToken ct)
+{
+    var result = await useCase.ExecutarAsync(request, ct);
+    return Accepted(new { result.CorrelationId, Status = "Queued" });
+}`,
       },
       en: {
-        code: `-- Non-SARGable predicate blocks index seek + SELECT *\nSELECT *\nFROM dbo.TollTransactions\nWHERE YEAR(event_date) = 2026\n  AND sync_status = 'PENDING'\nORDER BY event_date DESC;`,
-        note: "Wrapping event_date inside YEAR() prevents index seeks, forcing SQL Server to scan every data page (Table Scan) and sort 1.2M rows.",
-        elapsed: "1,420 ms",
-        reads: "18,420",
-        cost: "14.820",
-        verdict: "DIAGNOSTIC // BOTTLENECK: TABLE SCAN (84%) + SORT SPILL — NON-SARGABLE",
-        isBad: true,
-        ops: [
-          { name: "Table Scan [dbo.TollTransactions]", pct: 84, meta: "1,240,000 rows read · 18,420 pages (8KB)", bottleneck: true },
-          { name: "Sort (ORDER BY event_date DESC)", pct: 14, meta: "High memory grant · TempDB spill risk", bottleneck: false },
-          { name: "SELECT (Output Projection)", pct: 2, meta: "Wide row transfer (SELECT *)", bottleneck: false },
-        ],
+        title: "01. ASP.NET Core API & SOLID — Thin, Decoupled Entry Point",
+        impact: "Instant response for API consumers (202 Accepted) without blocking callers, backed by modular code that is easy to test and maintain.",
+        desc: "Thin controller applying SRP and Dependency Inversion (DIP): validates the HTTP contract, delegates to IRegisterEventUseCase, and returns 202 Accepted with a CorrelationId.",
+        logSrc: "API",
+        logMsg: "POST /api/v1/events validated (SRP/DIP) -> 202 Accepted",
+        logMs: "3ms",
+        code: `// SOLID: Controller only handles HTTP and depends on abstraction (DIP)
+[Authorize]
+[HttpPost("api/v1/events")]
+public async Task<IActionResult> EnqueueAsync(
+    [FromBody] TollEventRequest request,
+    [FromServices] IRegisterEventUseCase useCase,
+    CancellationToken ct)
+{
+    var result = await useCase.ExecuteAsync(request, ct);
+    return Accepted(new { result.CorrelationId, Status = "Queued" });
+}`,
       },
     },
-    after: {
+    queue: {
+      file: "Messaging/RabbitMqPublisher.cs",
       pt: {
-        code: `-- Indice coberto + predicado SARGable por intervalo\nCREATE NONCLUSTERED INDEX IX_Transacoes_Status_Data\n  ON dbo.TransacoesArrecadacao (status_envio, dt_evento DESC)\n  INCLUDE (id_concessao, valor_tarifa);\n\nSELECT id_concessao, dt_evento, valor_tarifa\nFROM dbo.TransacoesArrecadacao\nWHERE status_envio = 'PENDENTE'\n  AND dt_evento >= '2026-01-01' AND dt_evento < '2027-01-01'\nORDER BY dt_evento DESC;`,
-        note: "O filtro por intervalo habilita Index Seek direto na B-Tree já ordenada por dt_evento DESC, enquanto INCLUDE elimina Key Lookups na tabela base.",
-        elapsed: "8 ms",
-        reads: "42",
-        cost: "0.038",
-        verdict: "DIAGNÓSTICO // ÓTIMO: COVERING INDEX SEEK · -99.4% LATÊNCIA · 0 KEY LOOKUPS",
-        isBad: false,
-        ops: [
-          { name: "Index Seek [IX_Transacoes_Status_Data]", pct: 12, meta: "310 rows read · 42 logical reads · 0 Key Lookups", bottleneck: false },
-          { name: "Sort Eliminated (Index Ordered DESC)", pct: 0, meta: "Zero TempDB spill · Pre-ordered B-Tree leaf pages", bottleneck: false },
-          { name: "SELECT (Covered Columns Only)", pct: 2, meta: "Narrow payload (3 columns)", bottleneck: false },
-        ],
+        title: "02. Fila RabbitMQ — Publicação Durável com Contexto de Trace",
+        impact: "Nenhuma transação é perdida mesmo que um órgão regulador ou serviço externo fique lento ou fora do ar — a fila absorve picos com segurança.",
+        desc: "Publica eventos em fila durável propagando Activity.Current?.Id (W3C traceparent) nos headers AMQP para que o Worker dê continuidade ao mesmo Distributed Trace.",
+        logSrc: "RabbitMQ",
+        logMsg: "Publicado exchange=integracoes.topic routingKey=antt.envio (traceparent propagado)",
+        logMs: "5ms",
+        code: `// Propagacao de TraceContext nos headers AMQP para rastreio ponta a ponta
+public Task PublishAsync<T>(string routingKey, T payload, CancellationToken ct)
+{
+    var props = _channel.CreateBasicProperties();
+    props.Persistent = true;
+    props.Headers = new Dictionary<string, object>
+    {
+        ["traceparent"] = Activity.Current?.Id ?? string.Empty
+    };
+
+    var body = JsonSerializer.SerializeToUtf8Bytes(payload);
+    _channel.BasicPublish("integracoes.topic", routingKey, props, body);
+    return Task.CompletedTask;
+}`,
       },
       en: {
-        code: `-- Covering index + SARGable range predicate\nCREATE NONCLUSTERED INDEX IX_Toll_Status_Date\n  ON dbo.TollTransactions (sync_status, event_date DESC)\n  INCLUDE (concession_id, tariff_amount);\n\nSELECT concession_id, event_date, tariff_amount\nFROM dbo.TollTransactions\nWHERE sync_status = 'PENDING'\n  AND event_date >= '2026-01-01' AND event_date < '2027-01-01'\nORDER BY event_date DESC;`,
-        note: "Range filtering unlocks a direct B-Tree Index Seek already ordered by event_date DESC, while INCLUDE columns eliminate Key Lookups.",
-        elapsed: "8 ms",
-        reads: "42",
-        cost: "0.038",
-        verdict: "DIAGNOSTIC // OPTIMAL: COVERING INDEX SEEK · -99.4% LATENCY · 0 KEY LOOKUPS",
-        isBad: false,
-        ops: [
-          { name: "Index Seek [IX_Toll_Status_Date]", pct: 12, meta: "310 rows read · 42 logical reads · 0 Key Lookups", bottleneck: false },
-          { name: "Sort Eliminated (Ordered B-Tree)", pct: 0, meta: "Zero TempDB spill · Leaf pages pre-sorted DESC", bottleneck: false },
-          { name: "SELECT (Covered Columns Only)", pct: 2, meta: "Narrow payload (3 columns)", bottleneck: false },
-        ],
+        title: "02. RabbitMQ Queue — Durable Publish with Trace Propagation",
+        impact: "Zero transactions lost if a regulatory agency or third-party API slows down or goes offline — the durable queue safely absorbs spikes.",
+        desc: "Publishes persistent AMQP messages carrying Activity.Current?.Id (W3C traceparent) in headers so background workers seamlessly continue the same Distributed Trace.",
+        logSrc: "RabbitMQ",
+        logMsg: "Published exchange=integrations.topic routingKey=regulatory.sync (traceparent attached)",
+        logMs: "5ms",
+        code: `// Propagate TraceContext inside AMQP headers for end-to-end tracing
+public Task PublishAsync<T>(string routingKey, T payload, CancellationToken ct)
+{
+    var props = _channel.CreateBasicProperties();
+    props.Persistent = true;
+    props.Headers = new Dictionary<string, object>
+    {
+        ["traceparent"] = Activity.Current?.Id ?? string.Empty
+    };
+
+    var body = JsonSerializer.SerializeToUtf8Bytes(payload);
+    _channel.BasicPublish("integrations.topic", routingKey, props, body);
+    return Task.CompletedTask;
+}`,
+      },
+    },
+    worker: {
+      file: "Workers/IntegracaoWorker.cs",
+      pt: {
+        title: "03. .NET Worker Service — Escopo DI & Resiliência (Polly)",
+        impact: "Processamento resiliente em segundo plano: oscilações temporárias de rede são recuperadas automaticamente sem intervenção manual do suporte.",
+        desc: "BackgroundService resolve dependências Scoped de forma segura via IServiceScopeFactory e executa a integração externa sob política de retry exponencial (Polly) antes de enviar ACK.",
+        logSrc: "Worker",
+        logMsg: "Escopo DI criado -> IntegracaoHandler executado (Polly.Retry=0 falhas)",
+        logMs: "16ms",
+        code: `// BackgroundService com escopo DI isolado + politica de resiliencia Polly
+protected override async Task ExecuteAsync(CancellationToken ct)
+{
+    await _consumer.SubscribeAsync<EventoCommand>("eventos.regulatorios", async (cmd, token) =>
+    {
+        using var scope = _scopeFactory.CreateScope();
+        var handler = scope.ServiceProvider.GetRequiredService<IIntegracaoHandler>();
+
+        await _resiliencePipeline.ExecuteAsync(
+            async innerCt => await handler.ProcessarAsync(cmd, innerCt), token);
+    }, ct);
+}`,
+      },
+      en: {
+        title: "03. .NET Worker Service — Scoped DI & Polly Resilience",
+        impact: "Resilient background processing: transient network glitches recover automatically without manual intervention from operations.",
+        desc: "BackgroundService resolves Scoped services safely via IServiceScopeFactory and runs external calls inside a Polly exponential retry pipeline before acknowledging the message.",
+        logSrc: "Worker",
+        logMsg: "DI scope created -> IntegrationHandler succeeded (Polly.Retries=0)",
+        logMs: "16ms",
+        code: `// BackgroundService with isolated DI scope + Polly resilience pipeline
+protected override async Task ExecuteAsync(CancellationToken ct)
+{
+    await _consumer.SubscribeAsync<EventCommand>("regulatory.events", async (cmd, token) =>
+    {
+        using var scope = _scopeFactory.CreateScope();
+        var handler = scope.ServiceProvider.GetRequiredService<IIntegrationHandler>();
+
+        await _resiliencePipeline.ExecuteAsync(
+            async innerCt => await handler.ProcessAsync(cmd, innerCt), token);
+    }, ct);
+}`,
+      },
+    },
+    data: {
+      file: "Repositories/TransacaoRepository.cs",
+      pt: {
+        title: "04. EF Core (SQL Server) & MongoDB — Leitura Enxuta & Auditoria",
+        impact: "Relatórios e consultas rápidos sem sobrecarregar o SQL Server, combinados a histórico completo no MongoDB para auditoria regulatória.",
+        desc: "Consultas otimizadas sem ChangeTracker (AsNoTracking), filtros SARGables para uso de índice no SQL Server e registro de payload bruto no MongoDB para trilha de auditoria.",
+        logSrc: "EFCore+Mongo",
+        logMsg: "Commit SQL Server (Index Seek, 14 logical reads) + AuditDoc gravado no MongoDB",
+        logMs: "8ms",
+        code: `// Leitura leve com AsNoTracking + filtro SARGable + projecao direta
+public async Task<IReadOnlyList<ResumoTransacaoDto>> ListarPendentesAsync(
+    DateTime inicio, DateTime fim, CancellationToken ct)
+{
+    return await _db.Transacoes
+        .AsNoTracking()
+        .Where(t => t.Status == StatusEnvio.Pendente
+                 && t.DataEvento >= inicio && t.DataEvento < fim)
+        .OrderByDescending(t => t.DataEvento)
+        .Select(t => new ResumoTransacaoDto(t.Id, t.ConcessaoId, t.ValorTarifa))
+        .ToListAsync(ct);
+}`,
+      },
+      en: {
+        title: "04. EF Core (SQL Server) & MongoDB — Lean Reads & Audit Trail",
+        impact: "Fast reports and queries without overloading SQL Server, paired with a complete MongoDB payload archive for regulatory audits.",
+        desc: "Tracker-free queries using AsNoTracking(), SARGable date ranges for SQL Server index seeks, and raw payload storage in MongoDB for clean regulatory auditing.",
+        logSrc: "EFCore+Mongo",
+        logMsg: "SQL Server commit (Index Seek, 14 logical reads) + MongoDB AuditDoc saved",
+        logMs: "8ms",
+        code: `// Lean read with AsNoTracking + SARGable date filter + direct projection
+public async Task<IReadOnlyList<TransactionSummaryDto>> GetPendingAsync(
+    DateTime from, DateTime to, CancellationToken ct)
+{
+    return await _db.Transactions
+        .AsNoTracking()
+        .Where(t => t.Status == SyncStatus.Pending
+                 && t.EventDate >= from && t.EventDate < to)
+        .OrderByDescending(t => t.EventDate)
+        .Select(t => new TransactionSummaryDto(t.Id, t.ConcessionId, t.TariffAmount))
+        .ToListAsync(ct);
+}`,
+      },
+    },
+    obs: {
+      file: "Observability/IntegracaoTelemetry.cs",
+      pt: {
+        title: "05. Observabilidade — Logging Estruturado, Métricas & Traces",
+        impact: "Visibilidade total em produção: qualquer lentidão ou falha é diagnosticada em segundos pelo TraceId, reduzindo custos e tempo de resposta.",
+        desc: "Instrumentação nativa em .NET: ActivitySource abre spans para Distributed Tracing (OpenTelemetry), Meter registra métricas de negócio/latência e ILogger grava logs estruturados pesquisáveis (Serilog).",
+        logSrc: "OTel",
+        logMsg: "Span finalizado Status=OK | metric:eventos_processados_total+1 | Total=32ms",
+        logMs: "1ms",
+        code: `// OpenTelemetry (ActivitySource + Meter) + Logging estruturado (ILogger/Serilog)
+public void RegistrarEnvioConcluido(Guid concessaoId, double duracaoMs)
+{
+    using var activity = _activitySource.StartActivity("Integracao.Concluida");
+    activity?.SetTag("concessao.id", concessaoId);
+
+    _eventosProcessados.Add(1, new KeyValuePair<string, object?>("status", "ok"));
+    _latenciaHistogram.Record(duracaoMs);
+
+    _logger.LogInformation(
+        "Evento regulatorio enviado para {ConcessaoId} em {DuracaoMs}ms",
+        concessaoId, duracaoMs);
+}`,
+      },
+      en: {
+        title: "05. Observability — Structured Logging, Metrics & Traces",
+        impact: "Full production visibility: bottlenecks or errors are pinpointed in seconds via TraceId, cutting incident response time.",
+        desc: "Native .NET instrumentation: ActivitySource records distributed trace spans (OpenTelemetry), Meter tracks throughput/latency metrics, and ILogger emits structured logs (Serilog).",
+        logSrc: "OTel",
+        logMsg: "Span closed Status=OK | metric:events_processed_total+1 | Total=32ms",
+        logMs: "1ms",
+        code: `// OpenTelemetry (ActivitySource + Meter) + Structured Logging (ILogger/Serilog)
+public void RecordDispatchCompleted(Guid concessionId, double durationMs)
+{
+    using var activity = _activitySource.StartActivity("Integration.Completed");
+    activity?.SetTag("concession.id", concessionId);
+
+    _eventsProcessed.Add(1, new KeyValuePair<string, object?>("status", "ok"));
+    _latencyHistogram.Record(durationMs);
+
+    _logger.LogInformation(
+        "Regulatory event dispatched for {ConcessionId} in {DurationMs}ms",
+        concessionId, durationMs);
+}`,
       },
     },
   };
 
   let currentLang = DEFAULT_LANG;
-  let currentSqlMode = "before";
-  let oledChannel = 0; // 0 = Scroll V-DC Multimeter, 1 = System Metrics
-  const startTime = Date.now();
-  const waveHistory = new Array(28).fill(0);
+  let currentArchKey = "api";
+  let simTimer = null;
+  let tourState = "idle"; // "idle" | "running" | "paused" | "done"
+  let tourIndex = 0;
+  let stepStartedAt = 0;
+  let remainingMs = 0;
+  let currentTraceId = "idle";
+  let recordedLogs = [];
 
-  /* ---------------- Theme Management (Default: Technical Paper #F2F1EC) ---------------- */
-  function updateThemeButtonLabel(theme) {
-    const label = document.getElementById("theme-label");
-    if (!label) return;
-    const dict = I18N[currentLang];
-    label.textContent = theme === "dark" ? dict.btn_theme_dark : dict.btn_theme_paper;
+  /* ---------------- Safe C# Syntax Highlighter ---------------- */
+  function escapeHtml(str) {
+    return str
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;");
+  }
+
+  function highlightCSharp(raw) {
+    const escaped = escapeHtml(raw);
+    const tokenRegex =
+      /(\/\/[^\n]*|"(?:[^"\\]|\\.)*"|\[[A-Za-z0-9_]+(?:\([^\]]*\))?\]|\b(?:public|protected|private|override|async|await|var|using|return|new|void|string|double|object)\b|\b(?:Task|IActionResult|CancellationToken|DateTime|Guid|IReadOnlyList|Dictionary|KeyValuePair|Activity|JsonSerializer|StatusEnvio|SyncStatus|IRegistrarEventoUseCase|IRegisterEventUseCase|IIntegracaoHandler|IIntegrationHandler|EventoRequest|TollEventRequest|EventoCommand|EventCommand|ResumoTransacaoDto|TransactionSummaryDto)\b)/g;
+
+    return escaped.replace(tokenRegex, (match) => {
+      if (match.startsWith("//")) return `<span class="tok-cmt">${match}</span>`;
+      if (match.startsWith('"')) return `<span class="tok-str">${match}</span>`;
+      if (match.startsWith("[")) return `<span class="tok-attr">${match}</span>`;
+      if (/^(public|protected|private|override|async|await|var|using|return|new|void|string|double|object)$/.test(match)) {
+        return `<span class="tok-kw">${match}</span>`;
+      }
+      return `<span class="tok-type">${match}</span>`;
+    });
+  }
+
+  /* ---------------- Theme Management ---------------- */
+  function getSystemTheme() {
+    if (window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches) {
+      return "dark";
+    }
+    return "light";
   }
 
   function applyTheme(theme) {
@@ -468,14 +683,10 @@
     document.documentElement.setAttribute("data-theme", resolved);
     const metaTheme = document.querySelector('meta[name="theme-color"]');
     if (metaTheme) {
-      metaTheme.setAttribute("content", resolved === "dark" ? "#121211" : "#F2F1EC");
+      metaTheme.setAttribute("content", resolved === "dark" ? "#111113" : "#FAFAFA");
     }
     const btn = document.getElementById("theme-toggle");
-    if (btn) {
-      btn.setAttribute("aria-pressed", String(resolved === "dark"));
-    }
-    updateThemeButtonLabel(resolved);
-    drawOled();
+    if (btn) btn.setAttribute("aria-pressed", String(resolved === "dark"));
   }
 
   function initTheme() {
@@ -486,8 +697,14 @@
     } catch (_) {
       saved = null;
     }
+
     const initial =
-      paramTheme === "dark" || paramTheme === "light" ? paramTheme : saved || "light";
+      paramTheme === "dark" || paramTheme === "light"
+        ? paramTheme
+        : saved === "dark" || saved === "light"
+          ? saved
+          : getSystemTheme();
+
     applyTheme(initial);
 
     const btn = document.getElementById("theme-toggle");
@@ -503,221 +720,340 @@
     }
   }
 
-  /* ---------------- Micro OLED 128x64 Telemetry Instrument ---------------- */
-  function getScrollRatio() {
-    const max = Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
-    return Math.min(1, Math.max(0, window.scrollY / max));
+  /* ---------------- Interactive .NET Architecture + Guided Tour Simulator ---------------- */
+  function getStepDurationMs() {
+    const reduced =
+      window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    return reduced ? 120 : 2800;
   }
 
-  function drawOled() {
-    const canvas = document.getElementById("oled-canvas");
-    if (!canvas) return;
-    const ctx = canvas.getContext("2d");
-    if (!ctx) return;
+  function clearTourTimer() {
+    if (simTimer) {
+      clearTimeout(simTimer);
+      simTimer = null;
+    }
+  }
 
-    const W = canvas.width; // 128
-    const H = canvas.height; // 64
-    const ratio = getScrollRatio();
-    const volts = (ratio * 5.0).toFixed(2);
-    const pct = Math.round(ratio * 100);
-    const uptime = Math.floor((Date.now() - startTime) / 1000);
+  function resetAllNodeBars() {
+    document.querySelectorAll(".arch-node-bar-fill").forEach((fill) => {
+      fill.style.transition = "none";
+      fill.style.width = "0%";
+    });
+  }
 
-    // Clear OLED screen
-    ctx.fillStyle = "#0D0D0C";
-    ctx.fillRect(0, 0, W, H);
+  function animateNodeBar(key, fromPct, durationMs) {
+    resetAllNodeBars();
+    const fill = document.querySelector(`[data-arch-node="${key}"] .arch-node-bar-fill`);
+    if (!fill) return;
+    fill.style.transition = "none";
+    fill.style.width = `${fromPct}%`;
+    void fill.offsetWidth;
+    fill.style.transition = `width ${durationMs}ms linear`;
+    fill.style.width = "100%";
+  }
 
-    // Top status bar divider (SSD1306 two-zone aesthetic)
-    ctx.fillStyle = "#FF5624";
-    ctx.font = '600 8px "IBM Plex Mono", monospace';
-    ctx.textBaseline = "top";
-    if (oledChannel === 0) {
-      ctx.fillText("SSD1306", 3, 2);
-      ctx.fillText("CH1:V-DC", 78, 2);
-    } else {
-      ctx.fillText("SSD1306", 3, 2);
-      ctx.fillText("CH2:SYS", 82, 2);
+  function freezeNodeBar(key, pct) {
+    const fill = document.querySelector(`[data-arch-node="${key}"] .arch-node-bar-fill`);
+    if (!fill) return;
+    fill.style.transition = "none";
+    fill.style.width = `${pct}%`;
+  }
+
+  function updateSimControlsUI() {
+    const dict = I18N[currentLang];
+    const simBtn = document.getElementById("simulate-flow-btn");
+    const statusBadge = document.getElementById("trace-status-badge");
+
+    if (simBtn) {
+      simBtn.classList.toggle("running", tourState === "running");
+      if (tourState === "running") simBtn.textContent = dict.btn_sim_pause;
+      else if (tourState === "paused") simBtn.textContent = dict.btn_sim_resume;
+      else if (tourState === "done") simBtn.textContent = dict.btn_sim_replay;
+      else simBtn.textContent = dict.btn_sim_idle;
     }
 
-    ctx.fillStyle = "#3A3935";
-    ctx.fillRect(0, 12, W, 1);
-
-    if (oledChannel === 0) {
-      // Main multimeter reading
-      ctx.fillStyle = "#F2F1EC";
-      ctx.font = '700 20px "IBM Plex Mono", monospace';
-      ctx.fillText(`${volts}V`, 4, 17);
-
-      // Right-aligned scroll percentage
-      ctx.fillStyle = "#FF5624";
-      ctx.font = '600 9px "IBM Plex Mono", monospace';
-      ctx.fillText(`SCR:${String(pct).padStart(3, "0")}%`, 76, 25);
-
-      // Bottom oscilloscope waveform trace
-      ctx.strokeStyle = "#2E2D29";
-      ctx.lineWidth = 1;
-      ctx.beginPath();
-      ctx.moveTo(2, 59);
-      ctx.lineTo(W - 2, 59);
-      ctx.stroke();
-
-      ctx.strokeStyle = "#FF5624";
-      ctx.lineWidth = 1.25;
-      ctx.beginPath();
-      for (let i = 0; i < waveHistory.length; i++) {
-        const x = 4 + (i / (waveHistory.length - 1)) * (W - 8);
-        const y = 58 - waveHistory[i] * 14;
-        if (i === 0) ctx.moveTo(x, y);
-        else ctx.lineTo(x, y);
+    if (statusBadge) {
+      statusBadge.classList.remove("is-running", "is-paused", "is-done");
+      if (tourState === "running") {
+        statusBadge.textContent = `${dict.trace_status_running} (${tourIndex + 1}/${ARCH_ORDER.length})`;
+        statusBadge.classList.add("is-running");
+      } else if (tourState === "paused") {
+        statusBadge.textContent = `${dict.trace_status_paused} (${tourIndex + 1}/${ARCH_ORDER.length})`;
+        statusBadge.classList.add("is-paused");
+      } else if (tourState === "done") {
+        statusBadge.textContent = dict.trace_status_done;
+        statusBadge.classList.add("is-done");
+      } else {
+        statusBadge.textContent = dict.trace_status_idle;
       }
-      ctx.stroke();
-    } else {
-      // System telemetry readout
-      ctx.fillStyle = "#F2F1EC";
-      ctx.font = '600 10px "IBM Plex Mono", monospace';
-      ctx.fillText(`VP: ${window.innerWidth}x${window.innerHeight}`, 4, 18);
-      ctx.fillText(`UP: ${String(uptime).padStart(4, "0")}s`, 4, 33);
-
-      const themeCode = document.documentElement.getAttribute("data-theme") === "dark" ? "DRK" : "PPR";
-      ctx.fillStyle = "#FF5624";
-      ctx.fillText(`MODE: ${currentLang.toUpperCase()}/${themeCode}`, 4, 48);
     }
   }
 
-  function initOledDisplay() {
-    const chBtn = document.getElementById("oled-ch-btn");
-    const pushWave = () => {
-      waveHistory.shift();
-      waveHistory.push(getScrollRatio());
-      drawOled();
+  function renderTraceConsole() {
+    const logOut = document.getElementById("trace-log-output");
+    const traceBadge = document.getElementById("trace-id-badge");
+    const dict = I18N[currentLang];
+
+    if (traceBadge) traceBadge.textContent = `TraceId=${currentTraceId}`;
+    if (!logOut) return;
+
+    if (recordedLogs.length === 0) {
+      logOut.innerHTML = `<span class="log-ts">${escapeHtml(dict.trace_waiting)}</span>`;
+      return;
+    }
+
+    logOut.innerHTML = "";
+    recordedLogs.forEach((entry, idx) => {
+      const data = NET_ARCH_NODES[entry.key][currentLang];
+      const line = document.createElement("div");
+      line.className = "trace-line" + (idx === recordedLogs.length - 1 ? " is-latest" : "");
+      line.setAttribute("data-log-key", entry.key);
+      line.innerHTML =
+        `<span class="log-ts">[${escapeHtml(entry.time)}</span> ` +
+        `<span class="log-lvl">INF</span><span class="log-ts">]</span> ` +
+        `<span class="log-src">[${escapeHtml(data.logSrc)}]</span> ` +
+        `${escapeHtml(data.logMsg)} ` +
+        `<span class="log-meta">(${escapeHtml(data.logMs)})</span>`;
+      logOut.appendChild(line);
+    });
+
+    if (tourState === "done") {
+      const summary = document.createElement("div");
+      summary.className = "trace-summary";
+      summary.textContent = dict.trace_done_summary;
+      logOut.appendChild(summary);
+    }
+  }
+
+  function renderArchNode(key, animate = false) {
+    const node = NET_ARCH_NODES[key] || NET_ARCH_NODES.api;
+    currentArchKey = NET_ARCH_NODES[key] ? key : "api";
+    const stepNum = ARCH_ORDER.indexOf(currentArchKey) + 1;
+    const dict = I18N[currentLang];
+    const localized = node[currentLang];
+
+    document.querySelectorAll("[data-arch-node]").forEach((btn) => {
+      const active = btn.getAttribute("data-arch-node") === currentArchKey;
+      btn.classList.toggle("active", active);
+      btn.setAttribute("aria-selected", String(active));
+    });
+
+    const counterEl = document.getElementById("sim-step-counter");
+    if (counterEl) {
+      counterEl.textContent = `${dict.step_word} ${stepNum} / ${ARCH_ORDER.length}`;
+    }
+
+    const detail = document.getElementById("arch-detail");
+    const updateContent = () => {
+      const pillEl = document.getElementById("arch-step-pill");
+      const titleEl = document.getElementById("arch-detail-title");
+      const impactEl = document.getElementById("arch-detail-impact");
+      const descEl = document.getElementById("arch-detail-desc");
+      const fileEl = document.getElementById("arch-code-file");
+      const codeEl = document.getElementById("arch-code");
+
+      if (pillEl) {
+        pillEl.textContent = `${dict.step_word.toUpperCase()} 0${stepNum} ${dict.of_word.toUpperCase()} 0${ARCH_ORDER.length}`;
+      }
+      if (titleEl) titleEl.textContent = localized.title;
+      if (impactEl) impactEl.textContent = localized.impact;
+      if (descEl) descEl.textContent = localized.desc;
+      if (fileEl) fileEl.textContent = node.file;
+      if (codeEl) codeEl.innerHTML = highlightCSharp(localized.code);
     };
 
-    pushWave();
-
-    window.addEventListener("scroll", pushWave, { passive: true });
-    window.addEventListener("resize", drawOled, { passive: true });
-
-    if (chBtn) {
-      chBtn.addEventListener("click", () => {
-        oledChannel = oledChannel === 0 ? 1 : 0;
-        chBtn.setAttribute("data-channel", String(oledChannel + 1));
-        drawOled();
-      });
-    }
-
-    const reducedMotion =
-      window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    if (!reducedMotion) {
-      setInterval(() => {
-        pushWave();
-      }, 1000);
+    if (animate && detail) {
+      detail.classList.add("swapping");
+      setTimeout(() => {
+        updateContent();
+        detail.classList.remove("swapping");
+      }, 90);
+    } else {
+      updateContent();
     }
   }
 
-  /* ---------------- Tabular Project Index (Accordion + Filters) ---------------- */
-  function initProjectIndex() {
-    const triggers = document.querySelectorAll(".index-trigger");
-    triggers.forEach((btn) => {
+  function generateTraceId() {
+    return Array.from({ length: 12 }, () => Math.floor(Math.random() * 16).toString(16)).join("");
+  }
+
+  function formatTimeNow() {
+    const d = new Date();
+    const pad = (n) => String(n).padStart(2, "0");
+    return `${pad(d.getHours())}:${pad(d.getMinutes())}:${pad(d.getSeconds())}`;
+  }
+
+  function enterTourStep(index) {
+    clearTourTimer();
+    if (index >= ARCH_ORDER.length) {
+      tourState = "done";
+      resetAllNodeBars();
+      updateSimControlsUI();
+      renderTraceConsole();
+      return;
+    }
+
+    tourIndex = index;
+    const key = ARCH_ORDER[tourIndex];
+    const duration = getStepDurationMs();
+
+    renderArchNode(key, false);
+
+    const nodeBtn = document.querySelector(`[data-arch-node="${key}"]`);
+    if (nodeBtn) nodeBtn.classList.add("completed");
+
+    if (!recordedLogs.some((item) => item.key === key)) {
+      recordedLogs.push({ key, time: formatTimeNow() });
+    }
+    renderTraceConsole();
+
+    remainingMs = duration;
+    stepStartedAt = performance.now();
+    animateNodeBar(key, 0, duration);
+    updateSimControlsUI();
+
+    simTimer = setTimeout(() => {
+      enterTourStep(tourIndex + 1);
+    }, duration);
+  }
+
+  function startTour() {
+    clearTourTimer();
+    resetAllNodeBars();
+    tourState = "running";
+    tourIndex = 0;
+    currentTraceId = generateTraceId();
+    recordedLogs = [];
+
+    document.querySelectorAll("[data-arch-node]").forEach((btn) => {
+      btn.classList.remove("completed");
+    });
+
+    enterTourStep(0);
+  }
+
+  function pauseTour() {
+    if (tourState !== "running") return;
+    clearTourTimer();
+    const duration = getStepDurationMs();
+    const elapsed = Math.max(0, performance.now() - stepStartedAt);
+    remainingMs = Math.max(150, remainingMs - elapsed);
+    const pct = Math.min(98, Math.max(0, ((duration - remainingMs) / duration) * 100));
+    freezeNodeBar(ARCH_ORDER[tourIndex], pct);
+    tourState = "paused";
+    updateSimControlsUI();
+  }
+
+  function resumeTour() {
+    if (tourState !== "paused") return;
+    clearTourTimer();
+    tourState = "running";
+    const key = ARCH_ORDER[tourIndex];
+    const duration = getStepDurationMs();
+    const currentPct = Math.min(98, Math.max(0, ((duration - remainingMs) / duration) * 100));
+    stepStartedAt = performance.now();
+    animateNodeBar(key, currentPct, remainingMs);
+    updateSimControlsUI();
+
+    simTimer = setTimeout(() => {
+      enterTourStep(tourIndex + 1);
+    }, remainingMs);
+  }
+
+  function goToManualStage(key) {
+    clearTourTimer();
+    resetAllNodeBars();
+    const nextIdx = ARCH_ORDER.indexOf(key);
+    if (nextIdx >= 0) tourIndex = nextIdx;
+    if (tourState === "running") {
+      tourState = "paused";
+      remainingMs = getStepDurationMs();
+    }
+    renderArchNode(key, true);
+    updateSimControlsUI();
+  }
+
+  function initArchDiagram() {
+    renderArchNode("api", false);
+    updateSimControlsUI();
+
+    document.querySelectorAll("[data-arch-node]").forEach((btn) => {
       btn.addEventListener("click", () => {
-        const panelId = btn.getAttribute("aria-controls");
-        const panel = document.getElementById(panelId);
-        if (!panel) return;
-        const expanded = btn.getAttribute("aria-expanded") === "true";
-        const next = !expanded;
-        btn.setAttribute("aria-expanded", String(next));
-        panel.hidden = !next;
-        const stateBadge = btn.querySelector(".col-state");
-        if (stateBadge) {
-          stateBadge.textContent = next ? "−" : "+";
+        goToManualStage(btn.getAttribute("data-arch-node"));
+      });
+    });
+
+    const simBtn = document.getElementById("simulate-flow-btn");
+    if (simBtn) {
+      simBtn.addEventListener("click", () => {
+        if (tourState === "running") pauseTour();
+        else if (tourState === "paused") resumeTour();
+        else startTour();
+      });
+    }
+
+    const prevBtn = document.getElementById("step-prev-btn");
+    if (prevBtn) {
+      prevBtn.addEventListener("click", () => {
+        const curIdx = ARCH_ORDER.indexOf(currentArchKey);
+        const targetIdx = (curIdx - 1 + ARCH_ORDER.length) % ARCH_ORDER.length;
+        goToManualStage(ARCH_ORDER[targetIdx]);
+      });
+    }
+
+    const nextBtn = document.getElementById("step-next-btn");
+    if (nextBtn) {
+      nextBtn.addEventListener("click", () => {
+        const curIdx = ARCH_ORDER.indexOf(currentArchKey);
+        const targetIdx = (curIdx + 1) % ARCH_ORDER.length;
+        goToManualStage(ARCH_ORDER[targetIdx]);
+      });
+    }
+
+    const logOut = document.getElementById("trace-log-output");
+    if (logOut) {
+      logOut.addEventListener("click", (ev) => {
+        const line = ev.target.closest("[data-log-key]");
+        if (line) {
+          goToManualStage(line.getAttribute("data-log-key"));
         }
       });
-    });
+    }
 
-    const filterButtons = document.querySelectorAll("[data-filter]");
-    const items = document.querySelectorAll(".index-item[data-category]");
-
-    filterButtons.forEach((btn) => {
-      btn.addEventListener("click", () => {
-        const filter = btn.getAttribute("data-filter");
-        filterButtons.forEach((b) => {
-          const active = b === btn;
-          b.classList.toggle("active", active);
-          b.setAttribute("aria-pressed", String(active));
-        });
-
-        items.forEach((item) => {
-          const match = filter === "all" || item.getAttribute("data-category") === filter;
-          item.hidden = !match;
-        });
+    const copyCodeBtn = document.getElementById("copy-code-btn");
+    if (copyCodeBtn) {
+      let codeTimer = null;
+      copyCodeBtn.addEventListener("click", async () => {
+        const raw = NET_ARCH_NODES[currentArchKey][currentLang].code;
+        const ok = await copyText(raw);
+        if (ok) {
+          copyCodeBtn.textContent = I18N[currentLang].btn_code_copied;
+          clearTimeout(codeTimer);
+          codeTimer = setTimeout(() => {
+            copyCodeBtn.textContent = I18N[currentLang].btn_copy_code;
+          }, 1800);
+        }
       });
-    });
-  }
-
-  /* ---------------- Interactive SQL Execution Plan Inspector ---------------- */
-  function renderSqlPlan(mode) {
-    const resolved = mode === "after" ? "after" : "before";
-    currentSqlMode = resolved;
-    const plan = SQL_PLANS[resolved][currentLang];
-    if (!plan) return;
-
-    document.querySelectorAll("[data-sql-mode]").forEach((btn) => {
-      const active = btn.getAttribute("data-sql-mode") === resolved;
-      btn.classList.toggle("active", active);
-      btn.setAttribute("aria-pressed", String(active));
-    });
-
-    const codeEl = document.getElementById("sql-code");
-    const noteEl = document.getElementById("sql-note");
-    const elapsedEl = document.getElementById("sql-elapsed");
-    const readsEl = document.getElementById("sql-reads");
-    const costEl = document.getElementById("sql-cost");
-    const opsEl = document.getElementById("sql-ops");
-    const verdictEl = document.getElementById("sql-verdict");
-
-    if (codeEl) codeEl.textContent = plan.code;
-    if (noteEl) noteEl.textContent = plan.note;
-    if (elapsedEl) {
-      elapsedEl.textContent = plan.elapsed;
-      elapsedEl.classList.toggle("highlight", plan.isBad);
-    }
-    if (readsEl) {
-      readsEl.textContent = plan.reads;
-      readsEl.classList.toggle("highlight", plan.isBad);
-    }
-    if (costEl) costEl.textContent = plan.cost;
-
-    if (opsEl) {
-      opsEl.innerHTML = "";
-      plan.ops.forEach((op) => {
-        const row = document.createElement("div");
-        row.className = "op-row";
-        row.innerHTML = `
-          <div class="op-head">
-            <span class="op-name"></span>
-            <span class="op-cost"></span>
-          </div>
-          <div class="op-bar-track">
-            <div class="op-bar-fill${op.bottleneck ? " bottleneck" : ""}" style="width: ${op.pct}%;"></div>
-          </div>
-          <span class="op-meta"></span>
-        `;
-        row.querySelector(".op-name").textContent = op.name;
-        row.querySelector(".op-cost").textContent = `${op.pct}%`;
-        row.querySelector(".op-meta").textContent = op.meta;
-        opsEl.appendChild(row);
-      });
-    }
-
-    if (verdictEl) {
-      verdictEl.textContent = plan.verdict;
-      verdictEl.classList.toggle("is-bad", plan.isBad);
     }
   }
 
-  function initSqlLab() {
-    renderSqlPlan("before");
-    document.querySelectorAll("[data-sql-mode]").forEach((btn) => {
+  /* ---------------- Fluid CSS Grid Projects Accordion ---------------- */
+  function initProjectsList() {
+    document.querySelectorAll(".project-trigger").forEach((btn) => {
       btn.addEventListener("click", () => {
-        renderSqlPlan(btn.getAttribute("data-sql-mode"));
+        const panelId = btn.getAttribute("aria-controls");
+        const collapse = document.getElementById(panelId);
+        if (!collapse) return;
+
+        const next = btn.getAttribute("aria-expanded") !== "true";
+        btn.setAttribute("aria-expanded", String(next));
+        collapse.classList.toggle("is-open", next);
+        collapse.setAttribute("aria-hidden", String(!next));
+        if (next) {
+          collapse.removeAttribute("inert");
+        } else {
+          collapse.setAttribute("inert", "");
+        }
       });
     });
   }
@@ -760,10 +1096,9 @@
       btn.setAttribute("aria-pressed", String(match));
     });
 
-    const curTheme = document.documentElement.getAttribute("data-theme") || "light";
-    updateThemeButtonLabel(curTheme);
-    renderSqlPlan(currentSqlMode);
-    drawOled();
+    renderArchNode(currentArchKey, false);
+    updateSimControlsUI();
+    renderTraceConsole();
   }
 
   function initLanguage() {
@@ -777,8 +1112,14 @@
     });
   }
 
-  /* ---------------- 1-Click Copy Email ---------------- */
-  function fallbackCopyText(text) {
+  /* ---------------- Shared Clipboard Helper + Copy Email ---------------- */
+  async function copyText(text) {
+    if (navigator.clipboard && typeof navigator.clipboard.writeText === "function") {
+      try {
+        await navigator.clipboard.writeText(text);
+        return true;
+      } catch (_) {}
+    }
     const textarea = document.createElement("textarea");
     textarea.value = text;
     textarea.setAttribute("readonly", "");
@@ -798,40 +1139,87 @@
 
   function initCopyEmail() {
     const btn = document.getElementById("copy-email-btn");
+    const label = document.getElementById("copy-email-label");
     const live = document.getElementById("copy-live-region");
-    if (!btn) return;
+    if (!btn || !label) return;
 
     let timer = null;
     btn.addEventListener("click", async () => {
-      let copied = false;
-      if (navigator.clipboard && typeof navigator.clipboard.writeText === "function") {
-        try {
-          await navigator.clipboard.writeText(EMAIL);
-          copied = true;
-        } catch (_) {
-          copied = fallbackCopyText(EMAIL);
-        }
-      } else {
-        copied = fallbackCopyText(EMAIL);
-      }
-
-      if (copied) {
+      if (await copyText(EMAIL)) {
         const dict = I18N[currentLang];
         btn.classList.add("copied");
-        btn.textContent = dict.btn_copied;
+        label.textContent = dict.btn_copied;
         if (live) live.textContent = dict.copy_live;
 
         clearTimeout(timer);
         timer = setTimeout(() => {
           btn.classList.remove("copied");
-          btn.textContent = I18N[currentLang].btn_copy;
+          label.textContent = I18N[currentLang].btn_copy;
           if (live) live.textContent = "";
         }, 2500);
       }
     });
   }
 
-  /* ---------------- Navigation Scroll Spy & Mobile Menu ---------------- */
+  /* ---------------- Scroll Fluidity, Progress Bar & Navigation ---------------- */
+  function initScrollFluidity() {
+    const progressEl = document.getElementById("scroll-progress");
+    const header = document.querySelector(".site-header");
+    let ticking = false;
+
+    const updateScroll = () => {
+      ticking = false;
+      const max = Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
+      const pct = Math.min(100, Math.max(0, (window.scrollY / max) * 100));
+      if (progressEl) progressEl.style.width = `${pct}%`;
+      if (header) header.classList.toggle("scrolled", window.scrollY > 12);
+    };
+
+    window.addEventListener(
+      "scroll",
+      () => {
+        if (!ticking) {
+          ticking = true;
+          requestAnimationFrame(updateScroll);
+        }
+      },
+      { passive: true }
+    );
+    updateScroll();
+
+    // Progressive Reveal (safe fallback: immediately reveals elements in or above viewport)
+    const reveals = document.querySelectorAll("[data-reveal]");
+    const reduced =
+      window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+    if (!reduced && "IntersectionObserver" in window && reveals.length > 0) {
+      document.documentElement.classList.add("js-ready");
+
+      const revealObserver = new IntersectionObserver(
+        (entries, obs) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add("is-visible");
+              obs.unobserve(entry.target);
+            }
+          });
+        },
+        { rootMargin: "0px 0px -4% 0px", threshold: 0.04 }
+      );
+
+      reveals.forEach((el) => {
+        const rect = el.getBoundingClientRect();
+        if (rect.top < window.innerHeight * 0.96) {
+          el.classList.add("is-visible");
+        } else {
+          revealObserver.observe(el);
+        }
+      });
+    } else {
+      reveals.forEach((el) => el.classList.add("is-visible"));
+    }
+  }
+
   function initNavigation() {
     const menuToggle = document.getElementById("menu-toggle");
     const mobileNav = document.getElementById("nav-mobile");
@@ -865,7 +1253,7 @@
             }
           });
         },
-        { rootMargin: "-20% 0px -65% 0px", threshold: 0 }
+        { rootMargin: "-22% 0px -64% 0px", threshold: 0 }
       );
 
       sections.forEach((section) => observer.observe(section));
@@ -875,10 +1263,10 @@
   document.addEventListener("DOMContentLoaded", () => {
     initTheme();
     initLanguage();
-    initOledDisplay();
-    initProjectIndex();
-    initSqlLab();
+    initArchDiagram();
+    initProjectsList();
     initCopyEmail();
+    initScrollFluidity();
     initNavigation();
   });
 })();
